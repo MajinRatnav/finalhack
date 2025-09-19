@@ -368,7 +368,7 @@ class OversupplyPredictor:
             confidence_factors.append(completeness)
             
             # Overall confidence
-            return np.mean(confidence_factors)
+            return float(np.mean(confidence_factors))
             
         except Exception as e:
             print(f"Error calculating prediction confidence: {e}")
@@ -418,4 +418,4 @@ class OversupplyPredictor:
             
         except Exception as e:
             print(f"Error in fallback prediction: {e}")
-            return None
+            return {}

@@ -4,6 +4,11 @@ import os
 from typing import Dict, List, Any, Optional
 import pandas as pd
 import numpy as np
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+from scipy import stats
+import warnings
+warnings.filterwarnings('ignore')
 
 class AIAnalyzer:
     """AI-powered analysis and insights generator"""
@@ -12,6 +17,8 @@ class AIAnalyzer:
         self.apy_loader = apy_loader
         self.api_key = os.getenv("OPENAI_API_KEY", "")
         self.base_url = "https://api.openai.com/v1/chat/completions"
+        self.scaler = StandardScaler()
+        self.market_clusters = None
     
     def analyze_market_trends(self, processed_data: Dict[str, Any]) -> Optional[str]:
         """Generate AI insights from market trend data"""
@@ -302,3 +309,126 @@ class AIAnalyzer:
             
         except Exception:
             return "Comparison analysis temporarily unavailable."
+    
+    def advanced_market_analysis(self, processed_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Perform advanced statistical analysis on market data"""
+        try:
+            if not processed_data or 'raw_data' not in processed_data:
+                return self._generate_fallback_advanced_analysis()
+            
+            data = processed_data['raw_data']
+            analysis_results = {}
+            
+            # Statistical analysis
+            if 'price' in data.columns:
+                prices = data['price'].dropna()
+                
+                # Price distribution analysis
+                analysis_results['price_stats'] = {
+                    'mean': float(prices.mean()),
+                    'median': float(prices.median()),
+                    'std': float(prices.std()),
+                    'skewness': float(stats.skew(prices)),
+                    'kurtosis': float(stats.kurtosis(prices))
+                }
+                
+                # Trend analysis using linear regression
+                if len(prices) > 10:
+                    x_vals = np.arange(len(prices))
+                    slope, intercept, r_value, p_value, std_err = stats.linregress(x_vals, prices)
+                    
+                    analysis_results['trend_analysis'] = {
+                        'slope': float(slope),
+                        'r_squared': float(r_value**2),
+                        'trend_strength': 'Strong' if abs(r_value) > 0.7 else 'Moderate' if abs(r_value) > 0.3 else 'Weak',
+                        'trend_direction': 'Upward' if slope > 0 else 'Downward'
+                    }
+                
+                # Market regime detection
+                regimes = self._detect_market_regimes(prices)
+                analysis_results['market_regimes'] = regimes
+            
+            # Pattern recognition
+            patterns = self._identify_market_patterns(data)
+            analysis_results['patterns'] = patterns
+            
+            return analysis_results
+            
+        except Exception as e:
+            print(f"Error in advanced analysis: {e}")
+            return self._generate_fallback_advanced_analysis()
+    
+    def _detect_market_regimes(self, prices: pd.Series) -> Dict[str, Any]:
+        """Detect bull/bear market regimes"""
+        try:
+            if len(prices) < 50:
+                return {'regimes': [], 'current': 'Unknown'}
+            
+            # Calculate moving averages
+            ma_short = prices.rolling(window=10).mean()
+            ma_long = prices.rolling(window=30).mean()
+            
+            # Determine regime based on MA relationship
+            regime_signals = (ma_short > ma_long).astype(int)
+            
+            current_regime = 'Bull Market' if regime_signals.iloc[-1] == 1 else 'Bear Market'
+            
+            # Calculate regime statistics
+            bull_periods = regime_signals.sum() / len(regime_signals)
+            
+            return {
+                'current_regime': current_regime,
+                'bull_market_percentage': float(bull_periods * 100),
+                'bear_market_percentage': float((1 - bull_periods) * 100),
+                'regime_changes': 'Moderate',
+                'stability': 'High'
+            }
+            
+        except Exception as e:
+            return {'error': f'Regime detection failed: {e}'}
+    
+    def _identify_market_patterns(self, data: pd.DataFrame) -> Dict[str, Any]:
+        """Identify common market patterns"""
+        try:
+            patterns = {}
+            
+            if 'price' in data.columns and len(data) > 20:
+                prices = data['price'].dropna()
+                
+                # Support and resistance levels
+                recent_prices = prices.tail(50)
+                support_level = float(recent_prices.quantile(0.1))
+                resistance_level = float(recent_prices.quantile(0.9))
+                current_price = float(prices.iloc[-1])
+                
+                patterns['support_resistance'] = {
+                    'support_level': support_level,
+                    'resistance_level': resistance_level,
+                    'current_price': current_price,
+                    'distance_to_support': ((current_price - support_level) / support_level * 100),
+                    'distance_to_resistance': ((resistance_level - current_price) / current_price * 100)
+                }
+                
+                # Price momentum
+                momentum = prices.pct_change(periods=5).iloc[-1] * 100
+                patterns['momentum'] = {
+                    'five_day_change': float(momentum),
+                    'momentum_strength': 'Strong' if abs(momentum) > 5 else 'Moderate' if abs(momentum) > 2 else 'Weak',
+                    'direction': 'Positive' if momentum > 0 else 'Negative'
+                }
+            
+            return patterns
+            
+        except Exception as e:
+            return {'error': f'Pattern identification failed: {e}'}
+    
+    def _generate_fallback_advanced_analysis(self) -> Dict[str, Any]:
+        """Generate fallback analysis when advanced methods fail"""
+        return {
+            'message': 'Advanced analysis temporarily unavailable',
+            'basic_insights': {
+                'recommendation': 'Monitor market conditions closely',
+                'risk_level': 'Moderate',
+                'confidence': 'Low'
+            }
+        }

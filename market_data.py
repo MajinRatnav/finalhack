@@ -134,7 +134,7 @@ class MarketDataManager:
                 'price': float(market_entry.get('price', 0)),
                 'volume': int(market_entry.get('volume', 0)),
                 'market': market_entry.get('market'),
-                'date': market_entry.get('date').isoformat() if hasattr(market_entry.get('date'), 'isoformat') else str(market_entry.get('date')),
+                'date': market_entry.get('date').isoformat() if market_entry.get('date') and hasattr(market_entry.get('date'), 'isoformat') else str(market_entry.get('date', '')),
                 'quality': market_entry.get('quality'),
                 'timestamp': datetime.now().isoformat()
             }
@@ -166,7 +166,7 @@ class MarketDataManager:
                 'rainfall': float(weather_entry.get('rainfall', 0)),
                 'humidity': int(weather_entry.get('humidity', 0)),
                 'conditions': weather_entry.get('conditions'),
-                'date': weather_entry.get('date').isoformat() if hasattr(weather_entry.get('date'), 'isoformat') else str(weather_entry.get('date')),
+                'date': weather_entry.get('date').isoformat() if weather_entry.get('date') and hasattr(weather_entry.get('date'), 'isoformat') else str(weather_entry.get('date', '')),
                 'timestamp': datetime.now().isoformat()
             }
             
@@ -196,7 +196,7 @@ class MarketDataManager:
                 'crop': trend_entry.get('crop'),
                 'impact': int(trend_entry.get('impact', 5)),
                 'description': trend_entry.get('description'),
-                'date': trend_entry.get('date').isoformat() if hasattr(trend_entry.get('date'), 'isoformat') else str(trend_entry.get('date')),
+                'date': trend_entry.get('date').isoformat() if trend_entry.get('date') and hasattr(trend_entry.get('date'), 'isoformat') else str(trend_entry.get('date', '')),
                 'timestamp': datetime.now().isoformat()
             }
             

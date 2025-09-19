@@ -10,7 +10,7 @@ class DataProcessor:
     def __init__(self):
         self.processed_data_cache = {}
     
-    def process_market_data(self, historical_data: pd.DataFrame) -> Dict[str, Any]:
+    def process_market_data(self, historical_data: pd.DataFrame) -> Optional[Dict[str, Any]]:
         """Process historical market data for analysis"""
         try:
             if historical_data.empty:
@@ -35,7 +35,7 @@ class DataProcessor:
             
             seasonal_patterns = historical_data.groupby('month')['price'].agg([
                 'mean', 'std', 'count'
-            ]).to_dict('index')
+            ]).to_dict(orient='index')
             
             # Trend analysis
             recent_30_days = historical_data.tail(30)
@@ -156,8 +156,11 @@ class DataProcessor:
             indicators = {}
             
             if not market_data.empty and 'price' in market_data.columns and 'volume' in market_data.columns:
-                # Price-volume correlation
-                indicators['price_volume_correlation'] = market_data['price'].corr(market_data['volume'])
+                # Price-volume correlation  
+                if len(market_data['price'].dropna()) > 1 and len(market_data['volume'].dropna()) > 1:
+                    indicators['price_volume_correlation'] = market_data['price'].corr(market_data['volume'])
+                else:
+                    indicators['price_volume_correlation'] = 0.0
                 
                 # Demand elasticity (simplified)
                 price_change = market_data['price'].pct_change().dropna()
