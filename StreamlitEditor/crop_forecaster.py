@@ -74,7 +74,7 @@ class CropForecaster:
                 'changes': demand_changes,
                 'peak_week': peak_week,
                 'avg_change': avg_change,
-                'confidence': confidence,
+                #'confidence': confidence,
                 'market_sentiment': market_sentiment,
                 'base_demand': base_demand
             }

@@ -1,5 +1,15 @@
 {
-  "market_prices": [],
+  "market_prices": [
+    {
+      "crop": "Canola",
+      "price": 0.0,
+      "volume": 0,
+      "market": "Chicago",
+      "date": "2025-09-19",
+      "quality": "Premium",
+      "timestamp": "2025-09-19T13:39:54.023845"
+    }
+  ],
   "consumer_trends": [],
-  "last_updated": "2024-09-19T00:00:00"
+  "last_updated": "2025-09-19T13:39:54.023853"
 }

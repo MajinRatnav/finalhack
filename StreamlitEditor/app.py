@@ -218,7 +218,7 @@ elif page == "Demand Forecasting":
                     st.subheader("Forecast Summary")
                     st.metric("Peak Demand Week", f"Week {forecast_result['peak_week']}")
                     st.metric("Average Demand Change", f"{forecast_result['avg_change']:+.1f}%")
-                    st.metric("Confidence Score", f"{forecast_result['confidence']:.1%}")
+                    #st.metric("Confidence Score", f"{forecast_result['confidence']:.1%}")
                 
                 with col2:
                     st.subheader("AI Analysis")
@@ -230,99 +230,99 @@ elif page == "Demand Forecasting":
             else:
                 st.error("Unable to generate forecast. Please check input parameters and try again.")
 
-elif page == "Data Input":
-    st.title("Market Data Input System")
+# elif page == "Data Input":
+#     st.title("Market Data Input System")
     
-    # Data input tabs
-    tab1, tab2, tab3 = st.tabs(["Market Prices", "Weather Patterns", "Consumer Trends"])
+#     # Data input tabs
+#     tab1, tab2, tab3 = st.tabs(["Market Prices", "Weather Patterns", "Consumer Trends"])
     
-    with tab1:
-        st.subheader("Market Price Data Entry")
+#     with tab1:
+#         st.subheader("Market Price Data Entry")
         
-        col1, col2 = st.columns(2)
-        with col1:
-            available_crops_input = components['apy_loader'].get_available_crops()
-            crop_input = st.selectbox("Crop:", available_crops_input)
-            price_input = st.number_input("Price per unit ($):", min_value=0.0, step=0.01)
-            volume_input = st.number_input("Trading volume:", min_value=0, step=1000)
+#         col1, col2 = st.columns(2)
+#         with col1:
+#             available_crops_input = components['apy_loader'].get_available_crops()
+#             crop_input = st.selectbox("Crop:", available_crops_input)
+#             price_input = st.number_input("Price per unit ($):", min_value=0.0, step=0.01)
+#             volume_input = st.number_input("Trading volume:", min_value=0, step=1000)
         
-        with col2:
-            market_input = st.selectbox("Market:", ["Chicago", "New York", "Kansas City", "Minneapolis"])
-            date_input = st.date_input("Date:", value=datetime.now())
-            quality_input = st.selectbox("Quality grade:", ["Premium", "Standard", "Lower"])
+#         with col2:
+#             market_input = st.selectbox("Market:", ["Chicago", "New York", "Kansas City", "Minneapolis"])
+#             date_input = st.date_input("Date:", value=datetime.now())
+#             quality_input = st.selectbox("Quality grade:", ["Premium", "Standard", "Lower"])
         
-        if st.button("Add Market Data"):
-            market_entry = {
-                'crop': crop_input,
-                'price': price_input,
-                'volume': volume_input,
-                'market': market_input,
-                'date': date_input,
-                'quality': quality_input
-            }
+#         if st.button("Add Market Data"):
+#             market_entry = {
+#                 'crop': crop_input,
+#                 'price': price_input,
+#                 'volume': volume_input,
+#                 'market': market_input,
+#                 'date': date_input,
+#                 'quality': quality_input
+#             }
             
-            success = components['market_data'].add_market_data(market_entry)
-            if success:
-                st.success("Market data added successfully!")
-                st.rerun()
-            else:
-                st.error("Failed to add market data. Please try again.")
+#             success = components['market_data'].add_market_data(market_entry)
+#             if success:
+#                 st.success("Market data added successfully!")
+#                 st.rerun()
+#             else:
+#                 st.error("Failed to add market data. Please try again.")
     
-    with tab2:
-        st.subheader("Weather Pattern Data")
+#     with tab2:
+#         st.subheader("Weather Pattern Data")
         
-        col1, col2 = st.columns(2)
-        with col1:
-            region_input = st.selectbox("Region:", ["Midwest", "Great Plains", "California", "Southeast"])
-            temp_input = st.number_input("Average temperature (°F):", step=1.0)
-            rainfall_input = st.number_input("Rainfall (inches):", min_value=0.0, step=0.1)
+#         col1, col2 = st.columns(2)
+#         with col1:
+#             region_input = st.selectbox("Region:", ["Midwest", "Great Plains", "California", "Southeast"])
+#             temp_input = st.number_input("Average temperature (°F):", step=1.0)
+#             rainfall_input = st.number_input("Rainfall (inches):", min_value=0.0, step=0.1)
         
-        with col2:
-            humidity_input = st.slider("Humidity (%):", 0, 100, 50)
-            weather_date = st.date_input("Weather date:", value=datetime.now())
-            conditions_input = st.selectbox("Conditions:", ["Clear", "Partly Cloudy", "Cloudy", "Rainy", "Storm"])
+#         with col2:
+#             humidity_input = st.slider("Humidity (%):", 0, 100, 50)
+#             weather_date = st.date_input("Weather date:", value=datetime.now())
+#             conditions_input = st.selectbox("Conditions:", ["Clear", "Partly Cloudy", "Cloudy", "Rainy", "Storm"])
         
-        if st.button("Add Weather Data"):
-            weather_entry = {
-                'region': region_input,
-                'temperature': temp_input,
-                'rainfall': rainfall_input,
-                'humidity': humidity_input,
-                'date': weather_date,
-                'conditions': conditions_input
-            }
+#         if st.button("Add Weather Data"):
+#             weather_entry = {
+#                 'region': region_input,
+#                 'temperature': temp_input,
+#                 'rainfall': rainfall_input,
+#                 'humidity': humidity_input,
+#                 'date': weather_date,
+#                 'conditions': conditions_input
+#             }
             
-            success = components['market_data'].add_weather_data(weather_entry)
-            if success:
-                st.success("Weather data added successfully!")
-                st.rerun()
-            else:
-                st.error("Failed to add weather data. Please try again.")
+#             success = components['market_data'].add_weather_data(weather_entry)
+#             if success:
+#                 st.success("Weather data added successfully!")
+#                 st.rerun()
+#             else:
+#                 st.error("Failed to add weather data. Please try again.")
     
-    with tab3:
-        st.subheader("Consumer Trend Data")
+#     with tab3:
+#         st.subheader("Consumer Trend Data")
         
-        trend_type = st.selectbox("Trend type:", ["Demand Increase", "Demand Decrease", "Price Sensitivity", "Seasonal Preference"])
-        available_crops_trend = components['apy_loader'].get_available_crops()
-        crop_trend = st.selectbox("Affected crop:", available_crops_trend)
-        impact_score = st.slider("Impact score (1-10):", 1, 10, 5)
-        trend_description = st.text_area("Trend description:")
+#         trend_type = st.selectbox("Trend type:", ["Demand Increase", "Demand Decrease", "Price Sensitivity", "Seasonal Preference"])
+#         available_crops_trend = components['apy_loader'].get_available_crops()
+#         crop_trend = st.selectbox("Affected crop:", available_crops_trend)
+#         impact_score = st.slider("Impact score (1-10):", 1, 10, 5)
+#         trend_description = st.text_area("Trend description:")
         
-        if st.button("Add Consumer Trend"):
-            trend_entry = {
-                'type': trend_type,
-                'crop': crop_trend,
-                'impact': impact_score,
-                'description': trend_description,
-                'date': datetime.now()
-            }
+#         if st.button("Add Consumer Trend"):
+#             trend_entry = {
+#                 'type': trend_type,
+#                 'crop': crop_trend,
+#                 'impact': impact_score,
+#                 'description': trend_description,
+#                 'date': datetime.now()
+#             }
             
-            success = components['market_data'].add_consumer_trend(trend_entry)
-            if success:
-                st.success("Consumer trend added successfully!")
-                st.rerun()
-            else:
-                st.error("Failed to add consumer trend. Please try again.")
+#             success = components['market_data'].add_consumer_trend(trend_entry)
+#             if success:
+#                 st.success("Consumer trend added successfully!")
+#                 st.rerun()
+#             else:
+#                 st.error("Failed to add consumer trend. Please try again.")
 
 elif page == "Multi-Crop Comparison":
     st.title("Multi-Crop Performance Comparison")
