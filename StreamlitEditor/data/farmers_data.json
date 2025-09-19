@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "",
+    "crop": "Barley",
+    "quantity": 0.1,
+    "price": 0.0,
+    "location": "",
+    "coordinates": [
+      39.8283,
+      -98.5795
+    ],
+    "harvest_date": "2025-09-19",
+    "quality": "Premium",
+    "contact": "",
+    "organic": false,
+    "notes": "",
+    "registration_date": "2025-09-19"
+  },
+  {
+    "id": 2,
+    "name": "aura farmer",
+    "crop": "Rice",
+    "quantity": 1.5000000000000002,
+    "price": 10.0,
+    "location": "bengaluru",
+    "coordinates": [
+      12.9767936,
+      77.590082
+    ],
+    "harvest_date": "2025-09-19",
+    "quality": "Premium",
+    "contact": "8792790741",
+    "organic": true,
+    "notes": "",
+    "registration_date": "2025-09-19"
+  },
+  {
+    "id": 3,
+    "name": "aura farmer",
+    "crop": "Rice",
+    "quantity": 1.5000000000000002,
+    "price": 10.0,
+    "location": "bengaluru",
+    "coordinates": [
+      12.9767936,
+      77.590082
+    ],
+    "harvest_date": "2025-09-19",
+    "quality": "Premium",
+    "contact": "8792790741",
+    "organic": true,
+    "notes": "",
+    "registration_date": "2025-09-19"
+  }
+]

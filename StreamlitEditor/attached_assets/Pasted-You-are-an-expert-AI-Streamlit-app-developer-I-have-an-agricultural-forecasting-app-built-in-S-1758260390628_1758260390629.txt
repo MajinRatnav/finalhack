@@ -1,0 +1,36 @@
+You are an expert AI + Streamlit app developer.  
+I have an agricultural forecasting app built in Streamlit (`app.py`).  
+It already has multiple pages in the sidebar (`Dashboard`, `Market Analysis`, `Demand Forecasting`, `Data Input`, `Multi-Crop Comparison`).  
+
+👉 TASKS:  
+1. Maintain the existing UI layout and design.  
+2. Add a **new page in the sidebar dropdown** called **"Oversupply Prediction"**.  
+   - On this page, allow the user to select a crop, region/state, and upcoming time period.  
+   - Use a simple AI model (RandomForest or LSTM trained on APY crop production & price data) to forecast **oversupply risk** (e.g., "High", "Moderate", "Low").  
+   - Show:  
+     - Oversupply probability  
+     - Expected price drop (if oversupply occurs)  
+     - Visualizations (line chart of supply vs demand trend, and a gauge/indicator for risk).  
+
+3. Add another page in the dropdown called **"Demand-Supply Matching"**.  
+   - Purpose: Help farmers directly connect with consumers if oversupply is predicted.  
+   - Features:  
+     - Farmers can input crop, available quantity, and location.  
+     - Consumers/distributors can input their demand and location.  
+     - Show **matching results** (suggest nearby farmers to consumers and vice versa).  
+     - Display as an interactive table or map with match scores (distance + demand fit).  
+
+4. **Do not use OpenAPI.**  
+   - Instead, fetch relevant datasets from open agricultural datasets (e.g., APY dataset for production, AgMarkNet for prices, FAO/World Bank datasets for global data).  
+   - Integrate these into a preprocessing pipeline (DataProcessor, AIAnalyzer, etc.) just like the existing app components.  
+
+5. Implement a lightweight AI model:  
+   - Use historical production + demand data to train a RandomForest model for oversupply prediction.  
+   - Save/load the model with joblib.  
+   - Show predictions interactively when users submit inputs.  
+
+6. Make sure the new pages appear in the sidebar dropdown, preserve the current UI theme/layout, and work smoothly with the existing components.  
+
+⚡ Deliverable: Modified `app.py` (and helper module if needed) with new sidebar pages:  
+   - **Oversupply Prediction**  
+   - **Demand-Supply Matching**  

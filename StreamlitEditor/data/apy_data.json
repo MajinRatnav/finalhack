@@ -1,0 +1,5602 @@
+[
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2018,
+    "Area": 62429.28,
+    "Production": 217907.07,
+    "Productivity": 3.49
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2019,
+    "Area": 17603.18,
+    "Production": 69281.36,
+    "Productivity": 3.94
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2020,
+    "Area": 49128.69,
+    "Production": 231359.89,
+    "Productivity": 4.71
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2021,
+    "Area": 80378.91,
+    "Production": 331062.76,
+    "Productivity": 4.12
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2022,
+    "Area": 94944.92,
+    "Production": 454995.31,
+    "Productivity": 4.79
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2023,
+    "Area": 40549.22,
+    "Production": 117336.13,
+    "Productivity": 2.89
+  },
+  {
+    "Crop": "Rice",
+    "State": "California",
+    "Year": 2024,
+    "Area": 14996.69,
+    "Production": 59965.48,
+    "Productivity": 4.0
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 92437.41,
+    "Production": 412525.56,
+    "Productivity": 4.46
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 91653.03,
+    "Production": 319472.74,
+    "Productivity": 3.49
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 18615.57,
+    "Production": 73700.46,
+    "Productivity": 3.96
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 57213.65,
+    "Production": 198414.65,
+    "Productivity": 3.47
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 21880.82,
+    "Production": 105236.12,
+    "Productivity": 4.81
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 66895.93,
+    "Production": 388605.98,
+    "Productivity": 5.81
+  },
+  {
+    "Crop": "Rice",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 50979.11,
+    "Production": 220492.62,
+    "Productivity": 4.33
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 17421.78,
+    "Production": 78036.02,
+    "Productivity": 4.48
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 67687.6,
+    "Production": 235176.83,
+    "Productivity": 3.47
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 30859.73,
+    "Production": 134885.66,
+    "Productivity": 4.37
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 61794.42,
+    "Production": 263705.86,
+    "Productivity": 4.27
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 72144.55,
+    "Production": 242469.52,
+    "Productivity": 3.36
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 27878.9,
+    "Production": 113278.13,
+    "Productivity": 4.06
+  },
+  {
+    "Crop": "Rice",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 100542.22,
+    "Production": 461093.26,
+    "Productivity": 4.59
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 40307.73,
+    "Production": 140676.77,
+    "Productivity": 3.49
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 32604.74,
+    "Production": 112907.76,
+    "Productivity": 3.46
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 31846.88,
+    "Production": 123103.23,
+    "Productivity": 3.87
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 63217.05,
+    "Production": 290268.17,
+    "Productivity": 4.59
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 53028.56,
+    "Production": 248806.69,
+    "Productivity": 4.69
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 63188.81,
+    "Production": 291145.13,
+    "Productivity": 4.61
+  },
+  {
+    "Crop": "Rice",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 66216.17,
+    "Production": 216533.1,
+    "Productivity": 3.27
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 49529.43,
+    "Production": 241422.88,
+    "Productivity": 4.87
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 101922.84,
+    "Production": 341937.67,
+    "Productivity": 3.35
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 84676.7,
+    "Production": 395917.27,
+    "Productivity": 4.68
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 108483.08,
+    "Production": 466334.51,
+    "Productivity": 4.3
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 61137.89,
+    "Production": 275549.32,
+    "Productivity": 4.51
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 14960.73,
+    "Production": 62999.44,
+    "Productivity": 4.21
+  },
+  {
+    "Crop": "Rice",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 66801.54,
+    "Production": 159646.24,
+    "Productivity": 2.39
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 93052.74,
+    "Production": 489471.84,
+    "Productivity": 5.26
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 18658.42,
+    "Production": 65700.68,
+    "Productivity": 3.52
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 42002.46,
+    "Production": 172359.89,
+    "Productivity": 4.1
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 20765.91,
+    "Production": 94824.82,
+    "Productivity": 4.57
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 41248.57,
+    "Production": 162912.6,
+    "Productivity": 3.95
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 42224.14,
+    "Production": 201917.49,
+    "Productivity": 4.78
+  },
+  {
+    "Crop": "Rice",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 47228.22,
+    "Production": 153524.34,
+    "Productivity": 3.25
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 73486.97,
+    "Production": 317443.67,
+    "Productivity": 4.32
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 30092.15,
+    "Production": 99089.55,
+    "Productivity": 3.29
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 37082.17,
+    "Production": 168158.8,
+    "Productivity": 4.53
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 38249.47,
+    "Production": 176653.45,
+    "Productivity": 4.62
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 14004.61,
+    "Production": 57475.34,
+    "Productivity": 4.1
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 11780.56,
+    "Production": 54312.86,
+    "Productivity": 4.61
+  },
+  {
+    "Crop": "Rice",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 65543.6,
+    "Production": 260290.35,
+    "Productivity": 3.97
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 32321.9,
+    "Production": 155401.28,
+    "Productivity": 4.81
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 52883.16,
+    "Production": 214049.63,
+    "Productivity": 4.05
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 13970.56,
+    "Production": 69302.24,
+    "Productivity": 4.96
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 15414.37,
+    "Production": 54734.01,
+    "Productivity": 3.55
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 91860.83,
+    "Production": 426632.79,
+    "Productivity": 4.64
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 19973.59,
+    "Production": 86393.31,
+    "Productivity": 4.33
+  },
+  {
+    "Crop": "Rice",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 9332.37,
+    "Production": 41058.18,
+    "Productivity": 4.4
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 11616.36,
+    "Production": 49023.98,
+    "Productivity": 4.22
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 79216.7,
+    "Production": 396686.84,
+    "Productivity": 5.01
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 46302.16,
+    "Production": 217435.61,
+    "Productivity": 4.7
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 66637.42,
+    "Production": 314229.68,
+    "Productivity": 4.72
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 95734.48,
+    "Production": 289784.5,
+    "Productivity": 3.03
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 94946.77,
+    "Production": 427228.44,
+    "Productivity": 4.5
+  },
+  {
+    "Crop": "Rice",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 47270.66,
+    "Production": 216327.8,
+    "Productivity": 4.58
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 34463.9,
+    "Production": 168054.63,
+    "Productivity": 4.88
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 86727.66,
+    "Production": 400396.43,
+    "Productivity": 4.62
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 103014.17,
+    "Production": 392090.58,
+    "Productivity": 3.81
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 72867.5,
+    "Production": 219032.72,
+    "Productivity": 3.01
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 60926.93,
+    "Production": 290931.05,
+    "Productivity": 4.78
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 79950.15,
+    "Production": 350424.91,
+    "Productivity": 4.38
+  },
+  {
+    "Crop": "Rice",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 30224.97,
+    "Production": 146563.2,
+    "Productivity": 4.85
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2018,
+    "Area": 27262.96,
+    "Production": 95418.4,
+    "Productivity": 3.5
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2019,
+    "Area": 22117.26,
+    "Production": 74156.7,
+    "Productivity": 3.35
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2020,
+    "Area": 73580.37,
+    "Production": 251338.81,
+    "Productivity": 3.42
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2021,
+    "Area": 82102.62,
+    "Production": 242131.11,
+    "Productivity": 2.95
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2022,
+    "Area": 25139.0,
+    "Production": 77989.63,
+    "Productivity": 3.1
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2023,
+    "Area": 110357.74,
+    "Production": 224035.65,
+    "Productivity": 2.03
+  },
+  {
+    "Crop": "Wheat",
+    "State": "California",
+    "Year": 2024,
+    "Area": 55340.39,
+    "Production": 192244.47,
+    "Productivity": 3.47
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 71585.97,
+    "Production": 255061.66,
+    "Productivity": 3.56
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 62738.08,
+    "Production": 213816.6,
+    "Productivity": 3.41
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 96785.42,
+    "Production": 268010.22,
+    "Productivity": 2.77
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 15692.72,
+    "Production": 49394.24,
+    "Productivity": 3.15
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 64321.29,
+    "Production": 174743.78,
+    "Productivity": 2.72
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 35726.17,
+    "Production": 95736.28,
+    "Productivity": 2.68
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 78131.85,
+    "Production": 234779.72,
+    "Productivity": 3.0
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 62394.72,
+    "Production": 112363.23,
+    "Productivity": 1.8
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 39295.27,
+    "Production": 124975.64,
+    "Productivity": 3.18
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 28239.9,
+    "Production": 76279.48,
+    "Productivity": 2.7
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 43255.22,
+    "Production": 124756.67,
+    "Productivity": 2.88
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 92683.54,
+    "Production": 316948.87,
+    "Productivity": 3.42
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 57494.12,
+    "Production": 160639.13,
+    "Productivity": 2.79
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 27574.93,
+    "Production": 95197.27,
+    "Productivity": 3.45
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 27232.69,
+    "Production": 78077.41,
+    "Productivity": 2.87
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 113685.44,
+    "Production": 240227.63,
+    "Productivity": 2.11
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 19872.99,
+    "Production": 46606.16,
+    "Productivity": 2.35
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 28970.21,
+    "Production": 102772.51,
+    "Productivity": 3.55
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 44076.05,
+    "Production": 148286.51,
+    "Productivity": 3.36
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 70229.62,
+    "Production": 197820.02,
+    "Productivity": 2.82
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 77857.43,
+    "Production": 248637.9,
+    "Productivity": 3.19
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 89839.48,
+    "Production": 232762.87,
+    "Productivity": 2.59
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 43928.23,
+    "Production": 122200.57,
+    "Productivity": 2.78
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 58611.5,
+    "Production": 192228.06,
+    "Productivity": 3.28
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 27304.76,
+    "Production": 110950.3,
+    "Productivity": 4.06
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 85297.88,
+    "Production": 242003.72,
+    "Productivity": 2.84
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 79928.84,
+    "Production": 321760.9,
+    "Productivity": 4.03
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 44292.62,
+    "Production": 139688.81,
+    "Productivity": 3.15
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 34076.51,
+    "Production": 91928.74,
+    "Productivity": 2.7
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 95241.51,
+    "Production": 285002.05,
+    "Productivity": 2.99
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 59938.55,
+    "Production": 199494.32,
+    "Productivity": 3.33
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 70312.21,
+    "Production": 154859.45,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 37534.5,
+    "Production": 144650.89,
+    "Productivity": 3.85
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 83178.45,
+    "Production": 268424.43,
+    "Productivity": 3.23
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 56697.56,
+    "Production": 152672.02,
+    "Productivity": 2.69
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 70249.83,
+    "Production": 234084.86,
+    "Productivity": 3.33
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 73059.06,
+    "Production": 284478.54,
+    "Productivity": 3.89
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 14434.78,
+    "Production": 46669.95,
+    "Productivity": 3.23
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 31345.99,
+    "Production": 65569.88,
+    "Productivity": 2.09
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 24387.46,
+    "Production": 67577.2,
+    "Productivity": 2.77
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 83058.5,
+    "Production": 241298.8,
+    "Productivity": 2.91
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 77531.29,
+    "Production": 203051.23,
+    "Productivity": 2.62
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 58536.83,
+    "Production": 207610.67,
+    "Productivity": 3.55
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 59851.25,
+    "Production": 196015.58,
+    "Productivity": 3.28
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 96519.89,
+    "Production": 271396.73,
+    "Productivity": 2.81
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 92724.98,
+    "Production": 271701.99,
+    "Productivity": 2.93
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 18020.69,
+    "Production": 56974.9,
+    "Productivity": 3.16
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 13414.17,
+    "Production": 35749.39,
+    "Productivity": 2.67
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 32793.59,
+    "Production": 105129.6,
+    "Productivity": 3.21
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 94028.48,
+    "Production": 351364.42,
+    "Productivity": 3.74
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 83319.28,
+    "Production": 273871.72,
+    "Productivity": 3.29
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 28679.15,
+    "Production": 90325.43,
+    "Productivity": 3.15
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 71493.46,
+    "Production": 170861.74,
+    "Productivity": 2.39
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 32380.33,
+    "Production": 88630.62,
+    "Productivity": 2.74
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 25881.9,
+    "Production": 95321.38,
+    "Productivity": 3.68
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 108697.27,
+    "Production": 341902.08,
+    "Productivity": 3.15
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 13121.93,
+    "Production": 42687.98,
+    "Productivity": 3.25
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 23080.1,
+    "Production": 63379.01,
+    "Productivity": 2.75
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 47353.54,
+    "Production": 151903.75,
+    "Productivity": 3.21
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 52704.29,
+    "Production": 168603.36,
+    "Productivity": 3.2
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 44146.07,
+    "Production": 143403.66,
+    "Productivity": 3.25
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 49345.82,
+    "Production": 130230.59,
+    "Productivity": 2.64
+  },
+  {
+    "Crop": "Wheat",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 67606.57,
+    "Production": 257868.55,
+    "Productivity": 3.81
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2018,
+    "Area": 28824.06,
+    "Production": 223599.89,
+    "Productivity": 7.76
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2019,
+    "Area": 94099.47,
+    "Production": 599711.32,
+    "Productivity": 6.37
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2020,
+    "Area": 68637.13,
+    "Production": 556053.57,
+    "Productivity": 8.1
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2021,
+    "Area": 55297.11,
+    "Production": 354386.49,
+    "Productivity": 6.41
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2022,
+    "Area": 77282.07,
+    "Production": 549356.97,
+    "Productivity": 7.11
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2023,
+    "Area": 94275.79,
+    "Production": 662202.57,
+    "Productivity": 7.02
+  },
+  {
+    "Crop": "Corn",
+    "State": "California",
+    "Year": 2024,
+    "Area": 30490.26,
+    "Production": 251012.45,
+    "Productivity": 8.23
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 17855.42,
+    "Production": 154616.56,
+    "Productivity": 8.66
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 31038.23,
+    "Production": 204158.4,
+    "Productivity": 6.58
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 17903.41,
+    "Production": 124795.49,
+    "Productivity": 6.97
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 30920.79,
+    "Production": 210172.36,
+    "Productivity": 6.8
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 50625.08,
+    "Production": 318557.27,
+    "Productivity": 6.29
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 118051.47,
+    "Production": 615514.78,
+    "Productivity": 5.21
+  },
+  {
+    "Crop": "Corn",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 79337.68,
+    "Production": 636866.34,
+    "Productivity": 8.03
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 58799.33,
+    "Production": 387996.16,
+    "Productivity": 6.6
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 75824.13,
+    "Production": 408244.19,
+    "Productivity": 5.38
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 100871.8,
+    "Production": 568617.24,
+    "Productivity": 5.64
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 48994.88,
+    "Production": 364740.12,
+    "Productivity": 7.44
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 89082.37,
+    "Production": 685082.03,
+    "Productivity": 7.69
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 33244.37,
+    "Production": 231270.54,
+    "Productivity": 6.96
+  },
+  {
+    "Crop": "Corn",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 95203.47,
+    "Production": 646509.65,
+    "Productivity": 6.79
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 90608.19,
+    "Production": 636651.4,
+    "Productivity": 7.03
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 44225.16,
+    "Production": 285067.03,
+    "Productivity": 6.45
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 55612.05,
+    "Production": 325539.99,
+    "Productivity": 5.85
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 88920.16,
+    "Production": 529351.38,
+    "Productivity": 5.95
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 90358.32,
+    "Production": 622431.19,
+    "Productivity": 6.89
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 54024.9,
+    "Production": 416115.64,
+    "Productivity": 7.7
+  },
+  {
+    "Crop": "Corn",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 85636.11,
+    "Production": 547261.49,
+    "Productivity": 6.39
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 18773.8,
+    "Production": 121969.81,
+    "Productivity": 6.5
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 28913.45,
+    "Production": 200038.53,
+    "Productivity": 6.92
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 37214.94,
+    "Production": 311059.48,
+    "Productivity": 8.36
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 58895.76,
+    "Production": 399031.01,
+    "Productivity": 6.78
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 89560.9,
+    "Production": 542408.26,
+    "Productivity": 6.06
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 35285.76,
+    "Production": 245234.98,
+    "Productivity": 6.95
+  },
+  {
+    "Crop": "Corn",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 10808.56,
+    "Production": 75106.13,
+    "Productivity": 6.95
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 30590.01,
+    "Production": 215773.81,
+    "Productivity": 7.05
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 36726.32,
+    "Production": 218235.12,
+    "Productivity": 5.94
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 47517.79,
+    "Production": 285244.61,
+    "Productivity": 6.0
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 24261.98,
+    "Production": 194766.43,
+    "Productivity": 8.03
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 48060.23,
+    "Production": 374254.38,
+    "Productivity": 7.79
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 72020.5,
+    "Production": 509471.86,
+    "Productivity": 7.07
+  },
+  {
+    "Crop": "Corn",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 92320.24,
+    "Production": 490215.22,
+    "Productivity": 5.31
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 65351.88,
+    "Production": 455570.04,
+    "Productivity": 6.97
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 39588.83,
+    "Production": 230982.84,
+    "Productivity": 5.83
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 96739.36,
+    "Production": 677713.09,
+    "Productivity": 7.01
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 49770.67,
+    "Production": 338539.06,
+    "Productivity": 6.8
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 109075.12,
+    "Production": 732740.16,
+    "Productivity": 6.72
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 38697.5,
+    "Production": 307544.55,
+    "Productivity": 7.95
+  },
+  {
+    "Crop": "Corn",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 79199.85,
+    "Production": 523978.44,
+    "Productivity": 6.62
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 51148.45,
+    "Production": 385531.29,
+    "Productivity": 7.54
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 78359.15,
+    "Production": 421110.76,
+    "Productivity": 5.37
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 84047.29,
+    "Production": 600267.73,
+    "Productivity": 7.14
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 51846.35,
+    "Production": 392325.31,
+    "Productivity": 7.57
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 91553.41,
+    "Production": 637945.84,
+    "Productivity": 6.97
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 36049.66,
+    "Production": 305296.45,
+    "Productivity": 8.47
+  },
+  {
+    "Crop": "Corn",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 93239.04,
+    "Production": 682112.63,
+    "Productivity": 7.32
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 11885.61,
+    "Production": 70108.39,
+    "Productivity": 5.9
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 21951.06,
+    "Production": 138145.12,
+    "Productivity": 6.29
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 62971.34,
+    "Production": 404369.95,
+    "Productivity": 6.42
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 67998.49,
+    "Production": 518482.73,
+    "Productivity": 7.62
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 98021.19,
+    "Production": 676204.42,
+    "Productivity": 6.9
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 66405.91,
+    "Production": 354661.14,
+    "Productivity": 5.34
+  },
+  {
+    "Crop": "Corn",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 50174.3,
+    "Production": 386348.4,
+    "Productivity": 7.7
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 107822.63,
+    "Production": 537190.5,
+    "Productivity": 4.98
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 55554.77,
+    "Production": 369059.06,
+    "Productivity": 6.64
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 41621.46,
+    "Production": 316717.37,
+    "Productivity": 7.61
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 73494.81,
+    "Production": 571278.76,
+    "Productivity": 7.77
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 50509.11,
+    "Production": 240844.85,
+    "Productivity": 4.77
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 16675.41,
+    "Production": 107659.39,
+    "Productivity": 6.46
+  },
+  {
+    "Crop": "Corn",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 33910.18,
+    "Production": 239715.59,
+    "Productivity": 7.07
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2018,
+    "Area": 94252.68,
+    "Production": 242769.5,
+    "Productivity": 2.58
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2019,
+    "Area": 23594.72,
+    "Production": 73786.69,
+    "Productivity": 3.13
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2020,
+    "Area": 48134.84,
+    "Production": 115622.95,
+    "Productivity": 2.4
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2021,
+    "Area": 49884.49,
+    "Production": 111333.79,
+    "Productivity": 2.23
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2022,
+    "Area": 107389.13,
+    "Production": 302091.37,
+    "Productivity": 2.81
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2023,
+    "Area": 90822.28,
+    "Production": 250033.98,
+    "Productivity": 2.75
+  },
+  {
+    "Crop": "Barley",
+    "State": "California",
+    "Year": 2024,
+    "Area": 55314.47,
+    "Production": 176042.16,
+    "Productivity": 3.18
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 33410.58,
+    "Production": 91026.72,
+    "Productivity": 2.72
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 11923.89,
+    "Production": 30116.75,
+    "Productivity": 2.53
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 71026.72,
+    "Production": 227793.57,
+    "Productivity": 3.21
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 59180.38,
+    "Production": 143322.01,
+    "Productivity": 2.42
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 93499.8,
+    "Production": 292443.12,
+    "Productivity": 3.13
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 25064.19,
+    "Production": 57146.33,
+    "Productivity": 2.28
+  },
+  {
+    "Crop": "Barley",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 92792.28,
+    "Production": 330126.2,
+    "Productivity": 3.56
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 92910.24,
+    "Production": 308619.98,
+    "Productivity": 3.32
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 87057.92,
+    "Production": 263274.68,
+    "Productivity": 3.02
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 29709.12,
+    "Production": 97982.61,
+    "Productivity": 3.3
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 11504.58,
+    "Production": 43978.6,
+    "Productivity": 3.82
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 42815.55,
+    "Production": 137019.38,
+    "Productivity": 3.2
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 27272.01,
+    "Production": 72878.6,
+    "Productivity": 2.67
+  },
+  {
+    "Crop": "Barley",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 100206.81,
+    "Production": 266198.55,
+    "Productivity": 2.66
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 43973.98,
+    "Production": 145288.78,
+    "Productivity": 3.3
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 93638.76,
+    "Production": 300800.39,
+    "Productivity": 3.21
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 101528.0,
+    "Production": 260346.2,
+    "Productivity": 2.56
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 14869.42,
+    "Production": 46648.13,
+    "Productivity": 3.14
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 19501.09,
+    "Production": 43679.12,
+    "Productivity": 2.24
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 28040.1,
+    "Production": 85485.19,
+    "Productivity": 3.05
+  },
+  {
+    "Crop": "Barley",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 61972.24,
+    "Production": 146566.29,
+    "Productivity": 2.37
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 46796.92,
+    "Production": 132161.5,
+    "Productivity": 2.82
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 40714.36,
+    "Production": 108981.47,
+    "Productivity": 2.68
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 54707.01,
+    "Production": 191395.65,
+    "Productivity": 3.5
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 70987.25,
+    "Production": 196063.84,
+    "Productivity": 2.76
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 45989.99,
+    "Production": 150261.0,
+    "Productivity": 3.27
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 37442.83,
+    "Production": 84812.1,
+    "Productivity": 2.27
+  },
+  {
+    "Crop": "Barley",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 51174.94,
+    "Production": 167022.17,
+    "Productivity": 3.26
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 42321.4,
+    "Production": 113909.85,
+    "Productivity": 2.69
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 37297.18,
+    "Production": 104367.86,
+    "Productivity": 2.8
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 80786.12,
+    "Production": 292835.84,
+    "Productivity": 3.62
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 29569.46,
+    "Production": 77966.38,
+    "Productivity": 2.64
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 24036.39,
+    "Production": 77445.57,
+    "Productivity": 3.22
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 37314.4,
+    "Production": 109198.42,
+    "Productivity": 2.93
+  },
+  {
+    "Crop": "Barley",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 55898.71,
+    "Production": 199321.97,
+    "Productivity": 3.57
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 38285.99,
+    "Production": 125631.98,
+    "Productivity": 3.28
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 104832.56,
+    "Production": 297839.67,
+    "Productivity": 2.84
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 63392.78,
+    "Production": 184473.61,
+    "Productivity": 2.91
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 11802.29,
+    "Production": 33450.66,
+    "Productivity": 2.83
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 62285.06,
+    "Production": 173773.8,
+    "Productivity": 2.79
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 70597.82,
+    "Production": 202287.81,
+    "Productivity": 2.87
+  },
+  {
+    "Crop": "Barley",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 78505.47,
+    "Production": 204360.04,
+    "Productivity": 2.6
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 111673.72,
+    "Production": 245025.38,
+    "Productivity": 2.19
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 30862.37,
+    "Production": 67667.05,
+    "Productivity": 2.19
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 35517.78,
+    "Production": 112575.94,
+    "Productivity": 3.17
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 88955.12,
+    "Production": 309005.81,
+    "Productivity": 3.47
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 18583.84,
+    "Production": 60502.05,
+    "Productivity": 3.26
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 47102.22,
+    "Production": 135924.4,
+    "Productivity": 2.89
+  },
+  {
+    "Crop": "Barley",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 88718.1,
+    "Production": 183401.89,
+    "Productivity": 2.07
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 10718.47,
+    "Production": 31833.45,
+    "Productivity": 2.97
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 60645.71,
+    "Production": 213376.16,
+    "Productivity": 3.52
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 100075.0,
+    "Production": 157253.14,
+    "Productivity": 1.57
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 12557.75,
+    "Production": 38381.17,
+    "Productivity": 3.06
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 100319.77,
+    "Production": 351694.02,
+    "Productivity": 3.51
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 37635.31,
+    "Production": 102677.51,
+    "Productivity": 2.73
+  },
+  {
+    "Crop": "Barley",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 61162.89,
+    "Production": 179862.35,
+    "Productivity": 2.94
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 63645.12,
+    "Production": 167027.07,
+    "Productivity": 2.62
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 87991.99,
+    "Production": 273705.68,
+    "Productivity": 3.11
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 19728.42,
+    "Production": 70020.64,
+    "Productivity": 3.55
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 82275.34,
+    "Production": 215516.32,
+    "Productivity": 2.62
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 16683.71,
+    "Production": 42122.36,
+    "Productivity": 2.52
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 26992.19,
+    "Production": 51145.54,
+    "Productivity": 1.89
+  },
+  {
+    "Crop": "Barley",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 47717.62,
+    "Production": 121866.8,
+    "Productivity": 2.55
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2018,
+    "Area": 64967.84,
+    "Production": 116238.16,
+    "Productivity": 1.79
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2019,
+    "Area": 34124.13,
+    "Production": 65054.91,
+    "Productivity": 1.91
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2020,
+    "Area": 100804.91,
+    "Production": 218773.35,
+    "Productivity": 2.17
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2021,
+    "Area": 78534.37,
+    "Production": 142723.3,
+    "Productivity": 1.82
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2022,
+    "Area": 90370.5,
+    "Production": 159322.18,
+    "Productivity": 1.76
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2023,
+    "Area": 112694.18,
+    "Production": 213598.19,
+    "Productivity": 1.9
+  },
+  {
+    "Crop": "Cotton",
+    "State": "California",
+    "Year": 2024,
+    "Area": 37224.16,
+    "Production": 74526.54,
+    "Productivity": 2.0
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 55894.91,
+    "Production": 100225.25,
+    "Productivity": 1.79
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 18223.43,
+    "Production": 26212.79,
+    "Productivity": 1.44
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 48395.3,
+    "Production": 88955.46,
+    "Productivity": 1.84
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 65918.39,
+    "Production": 109761.52,
+    "Productivity": 1.67
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 92548.8,
+    "Production": 203316.67,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 88722.66,
+    "Production": 180107.41,
+    "Productivity": 2.03
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 32733.28,
+    "Production": 59386.69,
+    "Productivity": 1.81
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 72876.53,
+    "Production": 149742.51,
+    "Productivity": 2.05
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 27502.93,
+    "Production": 47937.79,
+    "Productivity": 1.74
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 52449.93,
+    "Production": 47344.72,
+    "Productivity": 0.9
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 62990.64,
+    "Production": 111552.96,
+    "Productivity": 1.77
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 93890.62,
+    "Production": 164057.73,
+    "Productivity": 1.75
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 87881.28,
+    "Production": 148223.1,
+    "Productivity": 1.69
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 33820.54,
+    "Production": 73639.69,
+    "Productivity": 2.18
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 12169.65,
+    "Production": 24258.35,
+    "Productivity": 1.99
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 47565.35,
+    "Production": 76016.42,
+    "Productivity": 1.6
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 80338.35,
+    "Production": 139203.68,
+    "Productivity": 1.73
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 79633.36,
+    "Production": 159584.14,
+    "Productivity": 2.0
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 56517.72,
+    "Production": 107214.76,
+    "Productivity": 1.9
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 65656.75,
+    "Production": 136105.7,
+    "Productivity": 2.07
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 74806.97,
+    "Production": 146454.83,
+    "Productivity": 1.96
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 68883.13,
+    "Production": 128119.3,
+    "Productivity": 1.86
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 71040.43,
+    "Production": 125603.77,
+    "Productivity": 1.77
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 66822.03,
+    "Production": 128820.94,
+    "Productivity": 1.93
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 51642.52,
+    "Production": 114169.93,
+    "Productivity": 2.21
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 52703.08,
+    "Production": 102283.1,
+    "Productivity": 1.94
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 76730.92,
+    "Production": 145306.56,
+    "Productivity": 1.89
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 86895.63,
+    "Production": 162695.68,
+    "Productivity": 1.87
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 44770.91,
+    "Production": 81964.17,
+    "Productivity": 1.83
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 84362.17,
+    "Production": 126237.19,
+    "Productivity": 1.5
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 9885.11,
+    "Production": 21795.37,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 57729.13,
+    "Production": 91846.57,
+    "Productivity": 1.59
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 86143.57,
+    "Production": 126332.53,
+    "Productivity": 1.47
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 58390.08,
+    "Production": 104022.64,
+    "Productivity": 1.78
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 75916.65,
+    "Production": 166952.32,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 80229.04,
+    "Production": 155548.8,
+    "Productivity": 1.94
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 59567.05,
+    "Production": 105835.3,
+    "Productivity": 1.78
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 56413.76,
+    "Production": 100870.94,
+    "Productivity": 1.79
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 38451.07,
+    "Production": 80891.57,
+    "Productivity": 2.1
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 14655.69,
+    "Production": 26369.03,
+    "Productivity": 1.8
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 32792.09,
+    "Production": 60083.23,
+    "Productivity": 1.83
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 109337.27,
+    "Production": 162014.42,
+    "Productivity": 1.48
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 23776.44,
+    "Production": 41314.9,
+    "Productivity": 1.74
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 41243.7,
+    "Production": 86541.81,
+    "Productivity": 2.1
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 55540.22,
+    "Production": 89044.61,
+    "Productivity": 1.6
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 32940.24,
+    "Production": 48279.65,
+    "Productivity": 1.47
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 29274.16,
+    "Production": 46108.27,
+    "Productivity": 1.58
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 67097.42,
+    "Production": 101300.69,
+    "Productivity": 1.51
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 51884.83,
+    "Production": 106077.52,
+    "Productivity": 2.04
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 58167.54,
+    "Production": 99365.8,
+    "Productivity": 1.71
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 61503.72,
+    "Production": 83599.41,
+    "Productivity": 1.36
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 45910.18,
+    "Production": 84253.77,
+    "Productivity": 1.84
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 36296.28,
+    "Production": 53631.28,
+    "Productivity": 1.48
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 18218.62,
+    "Production": 38667.79,
+    "Productivity": 2.12
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 101550.76,
+    "Production": 150353.07,
+    "Productivity": 1.48
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 64474.0,
+    "Production": 120048.6,
+    "Productivity": 1.86
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 51685.37,
+    "Production": 113625.01,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 34845.78,
+    "Production": 70970.3,
+    "Productivity": 2.04
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 38364.25,
+    "Production": 61080.38,
+    "Productivity": 1.59
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 83041.43,
+    "Production": 177988.57,
+    "Productivity": 2.14
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 74400.77,
+    "Production": 144313.14,
+    "Productivity": 1.94
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 39709.05,
+    "Production": 64048.02,
+    "Productivity": 1.61
+  },
+  {
+    "Crop": "Cotton",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 40871.84,
+    "Production": 75313.78,
+    "Productivity": 1.84
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2018,
+    "Area": 103133.3,
+    "Production": 189921.7,
+    "Productivity": 1.84
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2019,
+    "Area": 65589.63,
+    "Production": 146711.47,
+    "Productivity": 2.24
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2020,
+    "Area": 80113.68,
+    "Production": 214003.82,
+    "Productivity": 2.67
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2021,
+    "Area": 30077.77,
+    "Production": 55090.82,
+    "Productivity": 1.83
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2022,
+    "Area": 77509.16,
+    "Production": 177385.62,
+    "Productivity": 2.29
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2023,
+    "Area": 98186.58,
+    "Production": 213141.41,
+    "Productivity": 2.17
+  },
+  {
+    "Crop": "Soybean",
+    "State": "California",
+    "Year": 2024,
+    "Area": 66307.69,
+    "Production": 154431.54,
+    "Productivity": 2.33
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 98747.47,
+    "Production": 310647.6,
+    "Productivity": 3.15
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 15828.21,
+    "Production": 33287.99,
+    "Productivity": 2.1
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 59387.34,
+    "Production": 114731.42,
+    "Productivity": 1.93
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 79924.71,
+    "Production": 184484.75,
+    "Productivity": 2.31
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 18559.18,
+    "Production": 47742.52,
+    "Productivity": 2.57
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 55626.47,
+    "Production": 92987.22,
+    "Productivity": 1.67
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 44468.11,
+    "Production": 98903.84,
+    "Productivity": 2.22
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 69504.49,
+    "Production": 134952.88,
+    "Productivity": 1.94
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 90295.99,
+    "Production": 250198.28,
+    "Productivity": 2.77
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 22653.1,
+    "Production": 55084.69,
+    "Productivity": 2.43
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 86481.54,
+    "Production": 216515.15,
+    "Productivity": 2.5
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 35643.39,
+    "Production": 81804.69,
+    "Productivity": 2.3
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 103183.35,
+    "Production": 202153.86,
+    "Productivity": 1.96
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 89011.52,
+    "Production": 194782.1,
+    "Productivity": 2.19
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 28240.38,
+    "Production": 88691.35,
+    "Productivity": 3.14
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 42894.05,
+    "Production": 90189.55,
+    "Productivity": 2.1
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 68240.19,
+    "Production": 159161.46,
+    "Productivity": 2.33
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 10159.57,
+    "Production": 21084.46,
+    "Productivity": 2.08
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 64191.95,
+    "Production": 123460.28,
+    "Productivity": 1.92
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 113099.29,
+    "Production": 232519.03,
+    "Productivity": 2.06
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 88578.94,
+    "Production": 254144.52,
+    "Productivity": 2.87
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 19728.01,
+    "Production": 40939.39,
+    "Productivity": 2.08
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 42107.39,
+    "Production": 130221.64,
+    "Productivity": 3.09
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 104084.55,
+    "Production": 178210.67,
+    "Productivity": 1.71
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 52981.87,
+    "Production": 112367.07,
+    "Productivity": 2.12
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 90623.49,
+    "Production": 167936.47,
+    "Productivity": 1.85
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 20704.04,
+    "Production": 47011.32,
+    "Productivity": 2.27
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 25076.26,
+    "Production": 45993.6,
+    "Productivity": 1.83
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 73692.14,
+    "Production": 161854.65,
+    "Productivity": 2.2
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 84141.93,
+    "Production": 244669.78,
+    "Productivity": 2.91
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 81025.03,
+    "Production": 210071.68,
+    "Productivity": 2.59
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 26106.58,
+    "Production": 75798.89,
+    "Productivity": 2.9
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 75113.07,
+    "Production": 205929.21,
+    "Productivity": 2.74
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 30652.14,
+    "Production": 60905.04,
+    "Productivity": 1.99
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 55104.86,
+    "Production": 119619.91,
+    "Productivity": 2.17
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 62838.2,
+    "Production": 121383.26,
+    "Productivity": 1.93
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 94284.43,
+    "Production": 255559.49,
+    "Productivity": 2.71
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 38189.81,
+    "Production": 90421.22,
+    "Productivity": 2.37
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 74049.79,
+    "Production": 214846.19,
+    "Productivity": 2.9
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 51784.08,
+    "Production": 126648.29,
+    "Productivity": 2.45
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 50416.44,
+    "Production": 148328.95,
+    "Productivity": 2.94
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 10960.19,
+    "Production": 32188.14,
+    "Productivity": 2.94
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 44391.98,
+    "Production": 123131.62,
+    "Productivity": 2.77
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 51663.82,
+    "Production": 117554.14,
+    "Productivity": 2.28
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 88799.62,
+    "Production": 221631.03,
+    "Productivity": 2.5
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 42538.74,
+    "Production": 119319.51,
+    "Productivity": 2.8
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 57038.02,
+    "Production": 159268.99,
+    "Productivity": 2.79
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 69679.0,
+    "Production": 205309.08,
+    "Productivity": 2.95
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 83037.09,
+    "Production": 232079.05,
+    "Productivity": 2.79
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 56544.16,
+    "Production": 140019.46,
+    "Productivity": 2.48
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 14828.22,
+    "Production": 29096.07,
+    "Productivity": 1.96
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 60628.63,
+    "Production": 124682.35,
+    "Productivity": 2.06
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 21080.5,
+    "Production": 49516.66,
+    "Productivity": 2.35
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 60065.47,
+    "Production": 172857.49,
+    "Productivity": 2.88
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 18153.4,
+    "Production": 45910.65,
+    "Productivity": 2.53
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 54375.9,
+    "Production": 154587.3,
+    "Productivity": 2.84
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 19076.81,
+    "Production": 37784.56,
+    "Productivity": 1.98
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 34097.92,
+    "Production": 83932.76,
+    "Productivity": 2.46
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 95419.64,
+    "Production": 263428.3,
+    "Productivity": 2.76
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 82291.22,
+    "Production": 195846.02,
+    "Productivity": 2.38
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 77620.49,
+    "Production": 182540.68,
+    "Productivity": 2.35
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 13155.33,
+    "Production": 30122.76,
+    "Productivity": 2.29
+  },
+  {
+    "Crop": "Soybean",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 88652.82,
+    "Production": 217219.93,
+    "Productivity": 2.45
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2018,
+    "Area": 84121.11,
+    "Production": 4450295.88,
+    "Productivity": 52.9
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2019,
+    "Area": 76602.65,
+    "Production": 3372002.08,
+    "Productivity": 44.02
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2020,
+    "Area": 88466.36,
+    "Production": 4503940.36,
+    "Productivity": 50.91
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2021,
+    "Area": 81763.89,
+    "Production": 4234092.55,
+    "Productivity": 51.78
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2022,
+    "Area": 70291.33,
+    "Production": 3349670.57,
+    "Productivity": 47.65
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2023,
+    "Area": 29560.5,
+    "Production": 1406100.63,
+    "Productivity": 47.57
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "California",
+    "Year": 2024,
+    "Area": 25188.75,
+    "Production": 1248835.17,
+    "Productivity": 49.58
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 45410.0,
+    "Production": 1683799.75,
+    "Productivity": 37.08
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 67641.77,
+    "Production": 3578896.48,
+    "Productivity": 52.91
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 40548.93,
+    "Production": 1519886.36,
+    "Productivity": 37.48
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 105685.09,
+    "Production": 4569458.19,
+    "Productivity": 43.24
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 65560.14,
+    "Production": 2562011.07,
+    "Productivity": 39.08
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 107994.99,
+    "Production": 4505680.47,
+    "Productivity": 41.72
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 35254.27,
+    "Production": 1291603.22,
+    "Productivity": 36.64
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 27188.96,
+    "Production": 1024741.78,
+    "Productivity": 37.69
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 96495.8,
+    "Production": 5463718.12,
+    "Productivity": 56.62
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 78276.94,
+    "Production": 3026713.9,
+    "Productivity": 38.67
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 62543.89,
+    "Production": 2512046.69,
+    "Productivity": 40.16
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 86419.56,
+    "Production": 2787306.41,
+    "Productivity": 32.25
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 36488.19,
+    "Production": 2080040.69,
+    "Productivity": 57.01
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 95547.17,
+    "Production": 3799501.27,
+    "Productivity": 39.77
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 23705.82,
+    "Production": 1093134.63,
+    "Productivity": 46.11
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 31472.62,
+    "Production": 1694439.69,
+    "Productivity": 53.84
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 77349.99,
+    "Production": 3624626.49,
+    "Productivity": 46.86
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 53963.1,
+    "Production": 2674002.05,
+    "Productivity": 49.55
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 95209.88,
+    "Production": 4689746.36,
+    "Productivity": 49.26
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 87821.11,
+    "Production": 3769572.53,
+    "Productivity": 42.92
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 56148.21,
+    "Production": 2965700.43,
+    "Productivity": 52.82
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 30993.05,
+    "Production": 1440115.08,
+    "Productivity": 46.47
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 91934.83,
+    "Production": 3555704.85,
+    "Productivity": 38.68
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 15989.11,
+    "Production": 676259.66,
+    "Productivity": 42.3
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 51975.37,
+    "Production": 2955645.68,
+    "Productivity": 56.87
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 59770.51,
+    "Production": 2520087.56,
+    "Productivity": 42.16
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 15429.31,
+    "Production": 748575.28,
+    "Productivity": 48.52
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 51204.2,
+    "Production": 1841058.76,
+    "Productivity": 35.96
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 72993.87,
+    "Production": 2794608.74,
+    "Productivity": 38.29
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 112303.68,
+    "Production": 5658793.04,
+    "Productivity": 50.39
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 49083.54,
+    "Production": 2042642.47,
+    "Productivity": 41.62
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 75364.55,
+    "Production": 3258942.65,
+    "Productivity": 43.24
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 54882.67,
+    "Production": 2978790.27,
+    "Productivity": 54.28
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 40395.47,
+    "Production": 2609582.07,
+    "Productivity": 64.6
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 99380.22,
+    "Production": 3937027.19,
+    "Productivity": 39.62
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 11648.79,
+    "Production": 660136.66,
+    "Productivity": 56.67
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 25254.29,
+    "Production": 1239561.72,
+    "Productivity": 49.08
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 45984.92,
+    "Production": 2115416.66,
+    "Productivity": 46.0
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 70034.44,
+    "Production": 3201094.56,
+    "Productivity": 45.71
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 52769.71,
+    "Production": 2392067.74,
+    "Productivity": 45.33
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 23304.92,
+    "Production": 1219593.73,
+    "Productivity": 52.33
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 13835.66,
+    "Production": 540731.51,
+    "Productivity": 39.08
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 27418.13,
+    "Production": 1006190.43,
+    "Productivity": 36.7
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 55178.26,
+    "Production": 2458366.36,
+    "Productivity": 44.55
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 95563.0,
+    "Production": 4082558.99,
+    "Productivity": 42.72
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 30574.72,
+    "Production": 1371054.97,
+    "Productivity": 44.84
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 17127.83,
+    "Production": 835282.87,
+    "Productivity": 48.77
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 76174.14,
+    "Production": 2316599.59,
+    "Productivity": 30.41
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 30870.33,
+    "Production": 1264222.1,
+    "Productivity": 40.95
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 18748.23,
+    "Production": 867487.87,
+    "Productivity": 46.27
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 112264.77,
+    "Production": 4577663.31,
+    "Productivity": 40.78
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 64249.14,
+    "Production": 2545905.88,
+    "Productivity": 39.63
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 24301.68,
+    "Production": 1154730.01,
+    "Productivity": 47.52
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 61071.24,
+    "Production": 3162589.56,
+    "Productivity": 51.79
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 33333.24,
+    "Production": 1665764.2,
+    "Productivity": 49.97
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 35363.13,
+    "Production": 1936821.16,
+    "Productivity": 54.77
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 50505.44,
+    "Production": 2750406.32,
+    "Productivity": 54.46
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 21425.06,
+    "Production": 802620.02,
+    "Productivity": 37.46
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 52701.96,
+    "Production": 2418419.91,
+    "Productivity": 45.89
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 50790.75,
+    "Production": 2399702.66,
+    "Productivity": 47.25
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 18627.57,
+    "Production": 861142.74,
+    "Productivity": 46.23
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 48422.48,
+    "Production": 2553357.85,
+    "Productivity": 52.73
+  },
+  {
+    "Crop": "Sugarcane",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 24965.24,
+    "Production": 1038301.55,
+    "Productivity": 41.59
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2018,
+    "Area": 73933.78,
+    "Production": 2042543.21,
+    "Productivity": 27.63
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2019,
+    "Area": 51783.38,
+    "Production": 1236105.57,
+    "Productivity": 23.87
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2020,
+    "Area": 86349.53,
+    "Production": 2051876.19,
+    "Productivity": 23.76
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2021,
+    "Area": 51805.35,
+    "Production": 993685.65,
+    "Productivity": 19.18
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2022,
+    "Area": 57118.75,
+    "Production": 1212429.35,
+    "Productivity": 21.23
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2023,
+    "Area": 53893.36,
+    "Production": 1116824.12,
+    "Productivity": 20.72
+  },
+  {
+    "Crop": "Potato",
+    "State": "California",
+    "Year": 2024,
+    "Area": 16387.62,
+    "Production": 265620.99,
+    "Productivity": 16.21
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 48190.46,
+    "Production": 757752.97,
+    "Productivity": 15.72
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 10002.99,
+    "Production": 230207.63,
+    "Productivity": 23.01
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 36426.49,
+    "Production": 711117.57,
+    "Productivity": 19.52
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 76356.38,
+    "Production": 1820542.26,
+    "Productivity": 23.84
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 32661.85,
+    "Production": 781809.83,
+    "Productivity": 23.94
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 49699.62,
+    "Production": 1145670.67,
+    "Productivity": 23.05
+  },
+  {
+    "Crop": "Potato",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 60248.36,
+    "Production": 1347731.33,
+    "Productivity": 22.37
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 66395.37,
+    "Production": 1565470.45,
+    "Productivity": 23.58
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 21026.48,
+    "Production": 396747.98,
+    "Productivity": 18.87
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 46644.12,
+    "Production": 1025960.29,
+    "Productivity": 22.0
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 87497.75,
+    "Production": 1579544.92,
+    "Productivity": 18.05
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 12873.23,
+    "Production": 223513.58,
+    "Productivity": 17.36
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 14872.53,
+    "Production": 350961.43,
+    "Productivity": 23.6
+  },
+  {
+    "Crop": "Potato",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 85087.3,
+    "Production": 1533352.48,
+    "Productivity": 18.02
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 85708.77,
+    "Production": 2175744.83,
+    "Productivity": 25.39
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 88772.39,
+    "Production": 1960681.9,
+    "Productivity": 22.09
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 60587.38,
+    "Production": 1495250.28,
+    "Productivity": 24.68
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 56335.4,
+    "Production": 1446942.78,
+    "Productivity": 25.68
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 10508.47,
+    "Production": 202364.76,
+    "Productivity": 19.26
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 70140.07,
+    "Production": 1520890.35,
+    "Productivity": 21.68
+  },
+  {
+    "Crop": "Potato",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 47382.84,
+    "Production": 761002.85,
+    "Productivity": 16.06
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 56011.34,
+    "Production": 1233203.82,
+    "Productivity": 22.02
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 109739.01,
+    "Production": 2427527.24,
+    "Productivity": 22.12
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 20391.44,
+    "Production": 546538.76,
+    "Productivity": 26.8
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 17235.97,
+    "Production": 365982.78,
+    "Productivity": 21.23
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 39472.43,
+    "Production": 820133.1,
+    "Productivity": 20.78
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 85644.41,
+    "Production": 2013156.95,
+    "Productivity": 23.51
+  },
+  {
+    "Crop": "Potato",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 25415.04,
+    "Production": 543029.74,
+    "Productivity": 21.37
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 49784.0,
+    "Production": 1065608.04,
+    "Productivity": 21.4
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 36158.8,
+    "Production": 796213.03,
+    "Productivity": 22.02
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 31860.46,
+    "Production": 745456.37,
+    "Productivity": 23.4
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 36422.72,
+    "Production": 779561.51,
+    "Productivity": 21.4
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 33269.02,
+    "Production": 718581.39,
+    "Productivity": 21.6
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 62031.15,
+    "Production": 1312996.61,
+    "Productivity": 21.17
+  },
+  {
+    "Crop": "Potato",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 46147.14,
+    "Production": 918783.9,
+    "Productivity": 19.91
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 61770.71,
+    "Production": 1376447.7,
+    "Productivity": 22.28
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 34908.68,
+    "Production": 601147.25,
+    "Productivity": 17.22
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 83420.19,
+    "Production": 2435873.23,
+    "Productivity": 29.2
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 67293.62,
+    "Production": 1523468.63,
+    "Productivity": 22.64
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 10031.25,
+    "Production": 209780.36,
+    "Productivity": 20.91
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 107506.44,
+    "Production": 2286809.42,
+    "Productivity": 21.27
+  },
+  {
+    "Crop": "Potato",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 58656.16,
+    "Production": 1303279.17,
+    "Productivity": 22.22
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 25772.65,
+    "Production": 401572.18,
+    "Productivity": 15.58
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 86841.05,
+    "Production": 2195589.53,
+    "Productivity": 25.28
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 66328.34,
+    "Production": 1647976.41,
+    "Productivity": 24.85
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 46492.22,
+    "Production": 1000344.96,
+    "Productivity": 21.52
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 53865.43,
+    "Production": 1168032.84,
+    "Productivity": 21.68
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 77289.69,
+    "Production": 1842396.24,
+    "Productivity": 23.84
+  },
+  {
+    "Crop": "Potato",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 22236.99,
+    "Production": 438355.84,
+    "Productivity": 19.71
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 53272.61,
+    "Production": 1289180.38,
+    "Productivity": 24.2
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 28426.04,
+    "Production": 566012.13,
+    "Productivity": 19.91
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 25927.2,
+    "Production": 460071.59,
+    "Productivity": 17.74
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 84574.02,
+    "Production": 1786440.43,
+    "Productivity": 21.12
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 76478.33,
+    "Production": 1831425.31,
+    "Productivity": 23.95
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 62702.04,
+    "Production": 1402607.0,
+    "Productivity": 22.37
+  },
+  {
+    "Crop": "Potato",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 83233.09,
+    "Production": 1550296.11,
+    "Productivity": 18.63
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 48169.26,
+    "Production": 1160878.63,
+    "Productivity": 24.1
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 93940.39,
+    "Production": 1685762.08,
+    "Productivity": 17.95
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 53273.82,
+    "Production": 1062689.3,
+    "Productivity": 19.95
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 8921.77,
+    "Production": 249674.3,
+    "Productivity": 27.98
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 108125.65,
+    "Production": 1720291.12,
+    "Productivity": 15.91
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 102589.31,
+    "Production": 2291131.04,
+    "Productivity": 22.33
+  },
+  {
+    "Crop": "Potato",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 54535.31,
+    "Production": 949099.43,
+    "Productivity": 17.4
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2018,
+    "Area": 97071.65,
+    "Production": 2973055.65,
+    "Productivity": 30.63
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2019,
+    "Area": 79808.59,
+    "Production": 2665705.32,
+    "Productivity": 33.4
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2020,
+    "Area": 53433.9,
+    "Production": 2045926.42,
+    "Productivity": 38.29
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2021,
+    "Area": 25143.41,
+    "Production": 918687.22,
+    "Productivity": 36.54
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2022,
+    "Area": 50800.22,
+    "Production": 1746579.12,
+    "Productivity": 34.38
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2023,
+    "Area": 17622.07,
+    "Production": 622996.81,
+    "Productivity": 35.35
+  },
+  {
+    "Crop": "Tomato",
+    "State": "California",
+    "Year": 2024,
+    "Area": 22272.94,
+    "Production": 971613.49,
+    "Productivity": 43.62
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 27837.0,
+    "Production": 962526.86,
+    "Productivity": 34.58
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 24258.01,
+    "Production": 1134653.86,
+    "Productivity": 46.77
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 29417.45,
+    "Production": 1101307.32,
+    "Productivity": 37.44
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 56976.08,
+    "Production": 2457219.51,
+    "Productivity": 43.13
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 46521.61,
+    "Production": 1337770.65,
+    "Productivity": 28.76
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 11047.66,
+    "Production": 447137.53,
+    "Productivity": 40.47
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 86543.02,
+    "Production": 2208888.12,
+    "Productivity": 25.52
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 49057.89,
+    "Production": 1614019.97,
+    "Productivity": 32.9
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 18327.75,
+    "Production": 457220.65,
+    "Productivity": 24.95
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 38646.85,
+    "Production": 1532379.02,
+    "Productivity": 39.65
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 63078.93,
+    "Production": 2001382.26,
+    "Productivity": 31.73
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 69611.85,
+    "Production": 2622216.9,
+    "Productivity": 37.67
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 69326.95,
+    "Production": 2446357.45,
+    "Productivity": 35.29
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 53394.38,
+    "Production": 1871119.48,
+    "Productivity": 35.04
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 68385.8,
+    "Production": 2864584.5,
+    "Productivity": 41.89
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 41755.81,
+    "Production": 1501751.67,
+    "Productivity": 35.97
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 51207.88,
+    "Production": 1944602.21,
+    "Productivity": 37.97
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 62548.13,
+    "Production": 2240059.73,
+    "Productivity": 35.81
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 67087.41,
+    "Production": 2444554.79,
+    "Productivity": 36.44
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 85890.05,
+    "Production": 2736109.4,
+    "Productivity": 31.86
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 81571.03,
+    "Production": 2737948.63,
+    "Productivity": 33.57
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 57518.72,
+    "Production": 2372931.19,
+    "Productivity": 41.25
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 40987.06,
+    "Production": 1686991.34,
+    "Productivity": 41.16
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 61043.64,
+    "Production": 2455036.43,
+    "Productivity": 40.22
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 34142.61,
+    "Production": 1431547.89,
+    "Productivity": 41.93
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 66249.71,
+    "Production": 2048821.42,
+    "Productivity": 30.93
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 88104.27,
+    "Production": 3092893.4,
+    "Productivity": 35.1
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 20269.0,
+    "Production": 631868.72,
+    "Productivity": 31.17
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 25818.6,
+    "Production": 1061547.48,
+    "Productivity": 41.12
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 76674.0,
+    "Production": 3579863.55,
+    "Productivity": 46.69
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 47178.99,
+    "Production": 1533729.91,
+    "Productivity": 32.51
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 34720.95,
+    "Production": 1057744.5,
+    "Productivity": 30.46
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 34990.95,
+    "Production": 1241720.33,
+    "Productivity": 35.49
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 38787.35,
+    "Production": 1220088.73,
+    "Productivity": 31.46
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 48129.44,
+    "Production": 1845834.25,
+    "Productivity": 38.35
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 15071.73,
+    "Production": 683275.99,
+    "Productivity": 45.33
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 67476.04,
+    "Production": 2486438.52,
+    "Productivity": 36.85
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 59508.82,
+    "Production": 2329844.88,
+    "Productivity": 39.15
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 48617.85,
+    "Production": 1623397.06,
+    "Productivity": 33.39
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 12048.98,
+    "Production": 503532.68,
+    "Productivity": 41.79
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 60986.2,
+    "Production": 2226116.37,
+    "Productivity": 36.5
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 20492.91,
+    "Production": 961105.79,
+    "Productivity": 46.9
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 77689.14,
+    "Production": 2748832.62,
+    "Productivity": 35.38
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 86386.93,
+    "Production": 2747037.72,
+    "Productivity": 31.8
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 52563.29,
+    "Production": 1989051.45,
+    "Productivity": 37.84
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 95712.22,
+    "Production": 3387996.15,
+    "Productivity": 35.4
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 68789.37,
+    "Production": 2341310.47,
+    "Productivity": 34.04
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 68075.23,
+    "Production": 2476532.93,
+    "Productivity": 36.38
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 46549.53,
+    "Production": 1245098.68,
+    "Productivity": 26.75
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 81188.74,
+    "Production": 3236295.91,
+    "Productivity": 39.86
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 22707.36,
+    "Production": 841822.84,
+    "Productivity": 37.07
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 40249.71,
+    "Production": 1377741.77,
+    "Productivity": 34.23
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 21910.9,
+    "Production": 579734.52,
+    "Productivity": 26.46
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 14887.37,
+    "Production": 624264.96,
+    "Productivity": 41.93
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 88443.15,
+    "Production": 3571678.11,
+    "Productivity": 40.38
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 27193.45,
+    "Production": 946650.89,
+    "Productivity": 34.81
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 99817.88,
+    "Production": 3248713.09,
+    "Productivity": 32.55
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 77431.51,
+    "Production": 2692523.17,
+    "Productivity": 34.77
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 43790.72,
+    "Production": 1363489.37,
+    "Productivity": 31.14
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 18969.69,
+    "Production": 668385.94,
+    "Productivity": 35.23
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 14651.75,
+    "Production": 521457.66,
+    "Productivity": 35.59
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 51069.84,
+    "Production": 1976275.98,
+    "Productivity": 38.7
+  },
+  {
+    "Crop": "Tomato",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 18887.46,
+    "Production": 691910.67,
+    "Productivity": 36.63
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2018,
+    "Area": 12398.41,
+    "Production": 224426.22,
+    "Productivity": 18.1
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2019,
+    "Area": 20966.02,
+    "Production": 300351.02,
+    "Productivity": 14.33
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2020,
+    "Area": 55941.47,
+    "Production": 949371.69,
+    "Productivity": 16.97
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2021,
+    "Area": 14207.55,
+    "Production": 240349.04,
+    "Productivity": 16.92
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2022,
+    "Area": 42546.22,
+    "Production": 789563.99,
+    "Productivity": 18.56
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2023,
+    "Area": 48786.12,
+    "Production": 1227851.2,
+    "Productivity": 25.17
+  },
+  {
+    "Crop": "Onion",
+    "State": "California",
+    "Year": 2024,
+    "Area": 23908.17,
+    "Production": 372928.05,
+    "Productivity": 15.6
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2018,
+    "Area": 84952.38,
+    "Production": 1467548.56,
+    "Productivity": 17.27
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2019,
+    "Area": 33307.28,
+    "Production": 535525.07,
+    "Productivity": 16.08
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2020,
+    "Area": 35369.04,
+    "Production": 760596.64,
+    "Productivity": 21.5
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2021,
+    "Area": 15677.25,
+    "Production": 299039.13,
+    "Productivity": 19.07
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2022,
+    "Area": 29278.92,
+    "Production": 428384.85,
+    "Productivity": 14.63
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2023,
+    "Area": 63794.08,
+    "Production": 1099689.29,
+    "Productivity": 17.24
+  },
+  {
+    "Crop": "Onion",
+    "State": "Texas",
+    "Year": 2024,
+    "Area": 91751.68,
+    "Production": 1490436.87,
+    "Productivity": 16.24
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2018,
+    "Area": 51635.5,
+    "Production": 1013186.82,
+    "Productivity": 19.62
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2019,
+    "Area": 101777.9,
+    "Production": 2205766.32,
+    "Productivity": 21.67
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2020,
+    "Area": 59617.7,
+    "Production": 1187033.43,
+    "Productivity": 19.91
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2021,
+    "Area": 42770.97,
+    "Production": 789060.03,
+    "Productivity": 18.45
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2022,
+    "Area": 94178.28,
+    "Production": 1519922.12,
+    "Productivity": 16.14
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2023,
+    "Area": 78271.35,
+    "Production": 1212192.14,
+    "Productivity": 15.49
+  },
+  {
+    "Crop": "Onion",
+    "State": "Iowa",
+    "Year": 2024,
+    "Area": 50346.41,
+    "Production": 1109208.34,
+    "Productivity": 22.03
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2018,
+    "Area": 112150.69,
+    "Production": 2206444.05,
+    "Productivity": 19.67
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2019,
+    "Area": 11894.76,
+    "Production": 251931.56,
+    "Productivity": 21.18
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2020,
+    "Area": 75827.49,
+    "Production": 1539538.56,
+    "Productivity": 20.3
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2021,
+    "Area": 25042.06,
+    "Production": 448337.41,
+    "Productivity": 17.9
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2022,
+    "Area": 75114.45,
+    "Production": 1676661.19,
+    "Productivity": 22.32
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2023,
+    "Area": 80340.66,
+    "Production": 1504588.74,
+    "Productivity": 18.73
+  },
+  {
+    "Crop": "Onion",
+    "State": "Illinois",
+    "Year": 2024,
+    "Area": 26737.67,
+    "Production": 519483.68,
+    "Productivity": 19.43
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2018,
+    "Area": 29607.51,
+    "Production": 651432.24,
+    "Productivity": 22.0
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2019,
+    "Area": 34175.65,
+    "Production": 579735.11,
+    "Productivity": 16.96
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2020,
+    "Area": 61379.48,
+    "Production": 1102714.24,
+    "Productivity": 17.97
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2021,
+    "Area": 110279.85,
+    "Production": 1759850.11,
+    "Productivity": 15.96
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2022,
+    "Area": 74010.78,
+    "Production": 1441391.06,
+    "Productivity": 19.48
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2023,
+    "Area": 13220.0,
+    "Production": 251825.82,
+    "Productivity": 19.05
+  },
+  {
+    "Crop": "Onion",
+    "State": "Nebraska",
+    "Year": 2024,
+    "Area": 68606.35,
+    "Production": 1150699.06,
+    "Productivity": 16.77
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2018,
+    "Area": 18334.01,
+    "Production": 294673.42,
+    "Productivity": 16.07
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2019,
+    "Area": 94023.93,
+    "Production": 1728235.42,
+    "Productivity": 18.38
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2020,
+    "Area": 39973.59,
+    "Production": 478419.36,
+    "Productivity": 11.97
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2021,
+    "Area": 82728.93,
+    "Production": 1678909.29,
+    "Productivity": 20.29
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2022,
+    "Area": 70868.73,
+    "Production": 1532516.28,
+    "Productivity": 21.62
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2023,
+    "Area": 17243.75,
+    "Production": 366593.69,
+    "Productivity": 21.26
+  },
+  {
+    "Crop": "Onion",
+    "State": "Kansas",
+    "Year": 2024,
+    "Area": 24707.63,
+    "Production": 457578.45,
+    "Productivity": 18.52
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2018,
+    "Area": 65114.63,
+    "Production": 1368138.68,
+    "Productivity": 21.01
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2019,
+    "Area": 43286.9,
+    "Production": 760250.89,
+    "Productivity": 17.56
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2020,
+    "Area": 29153.36,
+    "Production": 537907.19,
+    "Productivity": 18.45
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2021,
+    "Area": 97613.42,
+    "Production": 1355198.83,
+    "Productivity": 13.88
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2022,
+    "Area": 76781.59,
+    "Production": 1518732.92,
+    "Productivity": 19.78
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2023,
+    "Area": 95610.28,
+    "Production": 1218664.81,
+    "Productivity": 12.75
+  },
+  {
+    "Crop": "Onion",
+    "State": "Minnesota",
+    "Year": 2024,
+    "Area": 63493.35,
+    "Production": 1413711.38,
+    "Productivity": 22.27
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2018,
+    "Area": 31069.66,
+    "Production": 550256.74,
+    "Productivity": 17.71
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2019,
+    "Area": 19780.13,
+    "Production": 420874.44,
+    "Productivity": 21.28
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2020,
+    "Area": 44815.92,
+    "Production": 563254.35,
+    "Productivity": 12.57
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2021,
+    "Area": 82861.36,
+    "Production": 1397519.92,
+    "Productivity": 16.87
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2022,
+    "Area": 27120.7,
+    "Production": 457786.43,
+    "Productivity": 16.88
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2023,
+    "Area": 82259.98,
+    "Production": 1189830.5,
+    "Productivity": 14.46
+  },
+  {
+    "Crop": "Onion",
+    "State": "Indiana",
+    "Year": 2024,
+    "Area": 23965.33,
+    "Production": 297885.97,
+    "Productivity": 12.43
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2018,
+    "Area": 38631.39,
+    "Production": 766699.6,
+    "Productivity": 19.85
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2019,
+    "Area": 66468.43,
+    "Production": 1184949.75,
+    "Productivity": 17.83
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2020,
+    "Area": 33327.96,
+    "Production": 638021.87,
+    "Productivity": 19.14
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2021,
+    "Area": 14954.89,
+    "Production": 282538.11,
+    "Productivity": 18.89
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2022,
+    "Area": 25581.08,
+    "Production": 535733.59,
+    "Productivity": 20.94
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2023,
+    "Area": 16830.44,
+    "Production": 316333.92,
+    "Productivity": 18.8
+  },
+  {
+    "Crop": "Onion",
+    "State": "Ohio",
+    "Year": 2024,
+    "Area": 55741.99,
+    "Production": 980660.15,
+    "Productivity": 17.59
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2018,
+    "Area": 32199.29,
+    "Production": 632297.95,
+    "Productivity": 19.64
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2019,
+    "Area": 24687.27,
+    "Production": 452985.81,
+    "Productivity": 18.35
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2020,
+    "Area": 77336.74,
+    "Production": 973645.98,
+    "Productivity": 12.59
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2021,
+    "Area": 24560.46,
+    "Production": 442872.84,
+    "Productivity": 18.03
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2022,
+    "Area": 9648.21,
+    "Production": 167841.11,
+    "Productivity": 17.4
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2023,
+    "Area": 37198.63,
+    "Production": 645595.55,
+    "Productivity": 17.36
+  },
+  {
+    "Crop": "Onion",
+    "State": "Wisconsin",
+    "Year": 2024,
+    "Area": 71662.34,
+    "Production": 1176207.31,
+    "Productivity": 16.41
+  }
+]
