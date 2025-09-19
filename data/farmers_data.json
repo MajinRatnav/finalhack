@@ -1,0 +1,77 @@
+{
+  "farmers": [
+    {
+      "name": "Test Farm dwnV6s",
+      "crop": "Corn",
+      "quantity": 100.0,
+      "price": 500.0,
+      "location": "Iowa, USA",
+      "harvest_date": "2025-09-19",
+      "quality": "Premium",
+      "contact": "test@farm.com",
+      "organic": false,
+      "notes": "",
+      "registration_date": "2025-09-19T06:40:40.603425",
+      "id": "farmer_1_20250919064040",
+      "coordinates": [
+        41.9216734,
+        -93.3122705
+      ]
+    },
+    {
+      "name": "Test Farm dwnV6s",
+      "crop": "Corn",
+      "quantity": 100.0,
+      "price": 500.0,
+      "location": "Iowa, USA",
+      "harvest_date": "2025-09-19",
+      "quality": "Premium",
+      "contact": "test@farm.com",
+      "organic": false,
+      "notes": "",
+      "registration_date": "2025-09-19T06:44:24.243005",
+      "id": "farmer_2_20250919064424",
+      "coordinates": [
+        41.9216734,
+        -93.3122705
+      ]
+    },
+    {
+      "name": "r h dhruva",
+      "crop": "Corn",
+      "quantity": 0.1,
+      "price": 30.0,
+      "location": "bengaluru,karnataka",
+      "harvest_date": "2025-09-19",
+      "quality": "Premium",
+      "contact": "8792790741",
+      "organic": true,
+      "notes": "",
+      "registration_date": "2025-09-19T13:16:28.104026",
+      "id": "farmer_3_20250919131628",
+      "coordinates": [
+        12.9767936,
+        77.590082
+      ]
+    },
+    {
+      "name": "r h dhruva",
+      "crop": "Corn",
+      "quantity": 0.1,
+      "price": 30.0,
+      "location": "bengaluru,karnataka",
+      "harvest_date": "2025-09-19",
+      "quality": "Premium",
+      "contact": "8792790741",
+      "organic": true,
+      "notes": "",
+      "registration_date": "2025-09-19T13:16:31.562521",
+      "id": "farmer_4_20250919131631",
+      "coordinates": [
+        12.9767936,
+        77.590082
+      ]
+    }
+  ],
+  "last_updated": "2025-09-19T13:16:31.928736"
+}

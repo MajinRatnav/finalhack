@@ -1,0 +1,101 @@
+{
+  "consumers": [
+    {
+      "name": "Test Distributor sJB8Fk",
+      "type": "Distributor",
+      "crop": "Corn",
+      "quantity": 50.0,
+      "location": "Illinois, USA",
+      "budget": 600.0,
+      "deadline": "2025-09-19",
+      "contact": "test@distributor.com",
+      "preferred_quality": [
+        "Premium",
+        "Grade A"
+      ],
+      "organic_preference": "Required",
+      "max_distance": 100,
+      "flexible_quantity": false,
+      "notes": "",
+      "registration_date": "2025-09-19T06:41:25.061537",
+      "id": "consumer_1_20250919064125",
+      "coordinates": [
+        40.0796606,
+        -89.4337288
+      ]
+    },
+    {
+      "name": "Test Distributor sJB8Fk",
+      "type": "Distributor",
+      "crop": "Corn",
+      "quantity": 50.0,
+      "location": "Illinois, USA",
+      "budget": 600.0,
+      "deadline": "2025-09-19",
+      "contact": "test@distributor.com",
+      "preferred_quality": [
+        "Premium",
+        "Grade A"
+      ],
+      "organic_preference": "Required",
+      "max_distance": 119,
+      "flexible_quantity": false,
+      "notes": "",
+      "registration_date": "2025-09-19T06:43:08.115169",
+      "id": "consumer_2_20250919064308",
+      "coordinates": [
+        40.0796606,
+        -89.4337288
+      ]
+    },
+    {
+      "name": "Test Distributor sJB8Fk",
+      "type": "Distributor",
+      "crop": "Corn",
+      "quantity": 50.0,
+      "location": "Illinois, USA",
+      "budget": 600.0,
+      "deadline": "2025-09-19",
+      "contact": "test@distributor.com",
+      "preferred_quality": [
+        "Premium",
+        "Grade A"
+      ],
+      "organic_preference": "Required",
+      "max_distance": 119,
+      "flexible_quantity": false,
+      "notes": "",
+      "registration_date": "2025-09-19T06:44:43.694255",
+      "id": "consumer_3_20250919064443",
+      "coordinates": [
+        40.0796606,
+        -89.4337288
+      ]
+    },
+    {
+      "name": "dhruva ",
+      "type": "Retailer",
+      "crop": "Corn",
+      "quantity": 0.1,
+      "location": "bengaluru",
+      "budget": 40.0,
+      "deadline": "2025-09-19",
+      "contact": "7892752660",
+      "preferred_quality": [
+        "Premium",
+        "Grade A"
+      ],
+      "organic_preference": "Required",
+      "max_distance": 100,
+      "flexible_quantity": true,
+      "notes": "",
+      "registration_date": "2025-09-19T13:17:13.246241",
+      "id": "consumer_4_20250919131713",
+      "coordinates": [
+        12.9767936,
+        77.590082
+      ]
+    }
+  ],
+  "last_updated": "2025-09-19T13:17:14.360250"
+}

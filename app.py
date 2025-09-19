@@ -413,86 +413,192 @@ elif page == "Oversupply Prediction":
                 st.error("Unable to analyze oversupply risk. Please check input parameters.")
 
 elif page == "Demand-Supply Matching":
-    st.title("Demand-Supply Optimization")
+    st.title("🤝 Farmer-Consumer Matching Platform")
+    st.markdown("Connect farmers with consumers and distributors for efficient supply chain matching")
     
-    available_crops = components['apy_loader'].get_available_crops()
+    # Main tabs for different user types
+    tab1, tab2, tab3 = st.tabs(["👨‍🌾 Farmer Registration", "🏪 Consumer/Distributor", "🔍 View Matches"])
     
-    # Demand input
-    st.subheader("Demand Requirements")
-    demand_crops = st.multiselect("Crops in demand:", available_crops)
-    
-    demand_data = {}
-    if demand_crops:
-        for crop in demand_crops:
-            col1, col2 = st.columns(2)
-            with col1:
-                quantity = st.number_input(f"{crop} quantity needed:", min_value=0.0, step=100.0, key=f"demand_{crop}")
-            with col2:
-                max_price = st.number_input(f"Max price for {crop} ($/unit):", min_value=0.0, step=0.1, key=f"price_{crop}")
+    with tab1:
+        st.subheader("Register Your Crop Supply")
+        
+        col1, col2 = st.columns(2)
+        with col1:
+            farmer_name = st.text_input("Farmer/Farm Name:", key="farmer_name")
+            available_crops = components['apy_loader'].get_available_crops()
+            farmer_crop = st.selectbox("Crop type:", available_crops, key="farmer_crop")
+            farmer_quantity = st.number_input("Available quantity (tons):", min_value=0.1, step=0.1, key="farmer_quantity")
+            farmer_price = st.number_input("Expected price per ton ($):", min_value=0.0, step=10.0, key="farmer_price")
+        
+        with col2:
+            farmer_location = st.text_input("Location (City, State):", key="farmer_location")
+            farmer_harvest_date = st.date_input("Harvest/Available date:", key="farmer_harvest_date")
+            farmer_quality = st.selectbox("Quality grade:", ["Premium", "Grade A", "Grade B", "Standard"], key="farmer_quality")
+            farmer_contact = st.text_input("Contact information:", key="farmer_contact")
+        
+        # Additional details
+        farmer_organic = st.checkbox("Organic certified", key="farmer_organic")
+        farmer_notes = st.text_area("Additional notes (storage, transportation, etc.):", key="farmer_notes")
+        
+        if st.button("Register Supply"):
+            farmer_data = {
+                'name': farmer_name,
+                'crop': farmer_crop,
+                'quantity': farmer_quantity,
+                'price': farmer_price,
+                'location': farmer_location,
+                'harvest_date': farmer_harvest_date,
+                'quality': farmer_quality,
+                'contact': farmer_contact,
+                'organic': farmer_organic,
+                'notes': farmer_notes,
+                'registration_date': datetime.now()
+            }
             
-            demand_data[crop] = {'quantity': quantity, 'max_price': max_price}
+            success = components['demand_supply_matcher'].register_farmer(farmer_data)
+            if success:
+                st.success("Supply registered successfully! You will be notified of potential matches.")
+                st.rerun()
+            else:
+                st.error("Failed to register supply. Please try again.")
     
-    # Supply input
-    st.subheader("Available Supply")
-    supply_crops = st.multiselect("Crops available for supply:", available_crops)
-    
-    supply_data = {}
-    if supply_crops:
-        for crop in supply_crops:
-            col1, col2 = st.columns(2)
-            with col1:
-                available_qty = st.number_input(f"{crop} available quantity:", min_value=0.0, step=100.0, key=f"supply_{crop}")
-            with col2:
-                min_price = st.number_input(f"Min price for {crop} ($/unit):", min_value=0.0, step=0.1, key=f"min_price_{crop}")
+    with tab2:
+        st.subheader("Register Your Crop Demand")
+        
+        col1, col2 = st.columns(2)
+        with col1:
+            consumer_name = st.text_input("Business/Consumer Name:", key="consumer_name")
+            consumer_type = st.selectbox("Type:", ["Distributor", "Retailer", "Processor", "Individual Consumer"], key="consumer_type")
+            available_crops_demand = components['apy_loader'].get_available_crops()
+            consumer_crop = st.selectbox("Crop needed:", available_crops_demand, key="consumer_crop")
+            consumer_quantity = st.number_input("Required quantity (tons):", min_value=0.1, step=0.1, key="consumer_quantity")
+        
+        with col2:
+            consumer_location = st.text_input("Delivery location (City, State):", key="consumer_location")
+            consumer_budget = st.number_input("Budget per ton ($):", min_value=0.0, step=10.0, key="consumer_budget")
+            consumer_deadline = st.date_input("Required by date:", key="consumer_deadline")
+            consumer_contact = st.text_input("Contact information:", key="consumer_contact")
+        
+        # Preferences
+        col1, col2 = st.columns(2)
+        with col1:
+            preferred_quality = st.multiselect(
+                "Acceptable quality grades:",
+                ["Premium", "Grade A", "Grade B", "Standard"],
+                default=["Premium", "Grade A"],
+                key="preferred_quality"
+            )
+            organic_preference = st.selectbox("Organic preference:", ["Required", "Preferred", "No preference"], key="organic_preference")
+        
+        with col2:
+            max_distance = st.slider("Maximum distance (miles):", 10, 500, 100, key="max_distance")
+            flexible_quantity = st.checkbox("Flexible on quantity", key="flexible_quantity")
+        
+        consumer_notes = st.text_area("Additional requirements:", key="consumer_notes")
+        
+        if st.button("Register Demand"):
+            consumer_data = {
+                'name': consumer_name,
+                'type': consumer_type,
+                'crop': consumer_crop,
+                'quantity': consumer_quantity,
+                'location': consumer_location,
+                'budget': consumer_budget,
+                'deadline': consumer_deadline,
+                'contact': consumer_contact,
+                'preferred_quality': preferred_quality,
+                'organic_preference': organic_preference,
+                'max_distance': max_distance,
+                'flexible_quantity': flexible_quantity,
+                'notes': consumer_notes,
+                'registration_date': datetime.now()
+            }
             
-            supply_data[crop] = {'quantity': available_qty, 'min_price': min_price}
+            success = components['demand_supply_matcher'].register_consumer(consumer_data)
+            if success:
+                st.success("Demand registered successfully! You will be notified of potential matches.")
+                st.rerun()
+            else:
+                st.error("Failed to register demand. Please try again.")
     
-    if st.button("Optimize Matching"):
-        if demand_data and supply_data:
-            with st.spinner("Optimizing demand-supply matching..."):
-                matching_result = components['demand_supply_matcher'].optimize_matching(
-                    demand_data, supply_data
+    with tab3:
+        st.subheader("Current Matches")
+        
+        # Filter options
+        col1, col2, col3 = st.columns(3)
+        with col1:
+            available_crops_filter = components['apy_loader'].get_available_crops()
+            filter_crop = st.selectbox("Filter by crop:", ["All"] + available_crops_filter)
+        with col2:
+            filter_distance = st.slider("Maximum distance (miles):", 10, 500, 200)
+        with col3:
+            sort_by = st.selectbox("Sort by:", ["Match Score", "Distance", "Price", "Quantity"])
+        
+        if st.button("Find Matches"):
+            with st.spinner("Finding optimal matches..."):
+                # Get matches
+                matches = components['demand_supply_matcher'].find_matches(
+                    crop_filter=filter_crop if filter_crop != "All" else None,
+                    max_distance=filter_distance,
+                    sort_by=sort_by.lower().replace(" ", "_")
                 )
                 
-                if matching_result:
-                    # Display matching results
-                    st.subheader("Optimal Matching Results")
+                if matches:
+                    st.subheader(f"Found {len(matches)} potential matches")
                     
-                    # Matching summary
-                    col1, col2, col3 = st.columns(3)
-                    with col1:
-                        st.metric("Total Matches", matching_result['total_matches'])
-                    with col2:
-                        st.metric("Total Value", f"${matching_result['total_value']:,.2f}")
-                    with col3:
-                        st.metric("Efficiency Score", f"{matching_result['efficiency_score']:.1%}")
+                    # Display matches in an interactive table
+                    matches_df = pd.DataFrame(matches)
                     
-                    # Detailed matching table
-                    if matching_result['matches']:
-                        st.subheader("Match Details")
-                        matches_df = pd.DataFrame(matching_result['matches'])
-                        st.dataframe(matches_df)
+                    # Create formatted dataframe
+                    formatted_matches = []
+                    for match in matches:
+                        formatted_matches.append({
+                            'Farmer': match['farmer_name'],
+                            'Consumer': match['consumer_name'],
+                            'Crop': match['crop'],
+                            'Quantity Available': f"{match['quantity_available']:.1f} tons",
+                            'Quantity Needed': f"{match['quantity_needed']:.1f} tons",
+                            'Distance (miles)': f"{match['distance']:.1f}",
+                            'Price Match': f"{match['price_compatibility']:.1%}",
+                            'Match Score': f"{match['match_score']:.1%}",
+                            'Farmer Contact': match['farmer_contact'],
+                            'Consumer Contact': match['consumer_contact']
+                        })
                     
-                    # Unmatched items
-                    if matching_result['unmatched_demand'] or matching_result['unmatched_supply']:
-                        st.subheader("Unmatched Items")
-                        col1, col2 = st.columns(2)
-                        
-                        with col1:
-                            if matching_result['unmatched_demand']:
-                                st.write("**Unmatched Demand:**")
-                                for item in matching_result['unmatched_demand']:
-                                    st.write(f"• {item}")
-                        
-                        with col2:
-                            if matching_result['unmatched_supply']:
-                                st.write("**Unmatched Supply:**")
-                                for item in matching_result['unmatched_supply']:
-                                    st.write(f"• {item}")
+                    matches_display_df = pd.DataFrame(formatted_matches)
+                    st.dataframe(matches_display_df, use_container_width=True)
+                    
+                    # Map visualization
+                    if len(matches) > 0:
+                        st.subheader("Geographic Distribution of Matches")
+                        map_fig = components['demand_supply_matcher'].create_matches_map(matches)
+                        st.plotly_chart(map_fig, use_container_width=True)
+                    
+                    # Export matches
+                    if st.button("Export Matches"):
+                        export_data = components['demand_supply_matcher'].export_matches(matches)
+                        st.download_button(
+                            label="Download Matches CSV",
+                            data=export_data,
+                            file_name=f"demand_supply_matches_{datetime.now().strftime('%Y%m%d')}.csv",
+                            mime="text/csv"
+                        )
                 else:
-                    st.error("Unable to optimize matching. Please check input data.")
-        else:
-            st.warning("Please specify both demand and supply data for matching.")
+                    st.info("No matches found with current filters. Try adjusting the criteria.")
+        
+        # Summary statistics
+        st.subheader("Platform Statistics")
+        stats = components['demand_supply_matcher'].get_platform_stats()
+        if stats:
+            col1, col2, col3, col4 = st.columns(4)
+            with col1:
+                st.metric("Registered Farmers", stats['total_farmers'])
+            with col2:
+                st.metric("Registered Consumers", stats['total_consumers'])
+            with col3:
+                st.metric("Successful Matches", stats['successful_matches'])
+            with col4:
+                st.metric("Total Volume Matched", f"{stats['total_volume']:.1f} tons")
 
 # Footer
 st.sidebar.markdown("---")

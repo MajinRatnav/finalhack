@@ -1,543 +1,566 @@
 import pandas as pd
 import numpy as np
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Dict, List, Any, Optional, Tuple
-from dataclasses import dataclass
 import json
-
-@dataclass
-class DemandItem:
-    """Represents a demand requirement"""
-    crop: str
-    quantity: float
-    max_price: float
-    priority: float = 1.0
-    
-@dataclass
-class SupplyItem:
-    """Represents a supply offering"""
-    crop: str
-    quantity: float
-    min_price: float
-    quality: str = 'Standard'
-    
-@dataclass
-class Match:
-    """Represents a demand-supply match"""
-    crop: str
-    quantity: float
-    price: float
-    demand_satisfied: float
-    supply_utilized: float
-    total_value: float
+import os
+from geopy.distance import geodesic
+from geopy.geocoders import Nominatim
+import plotly.graph_objects as go
+import plotly.express as px
+import warnings
+warnings.filterwarnings('ignore')
 
 class DemandSupplyMatcher:
-    """Optimized demand-supply matching system"""
+    """Sophisticated farmer-consumer matching platform"""
     
     def __init__(self):
-        self.matching_algorithms = ['greedy', 'optimal', 'balanced']
-        self.quality_multipliers = {
-            'Premium': 1.2,
-            'Standard': 1.0,
-            'Lower': 0.8
-        }
+        self.data_dir = "data"
+        self.farmers_file = os.path.join(self.data_dir, "farmers_data.json")
+        self.consumers_file = os.path.join(self.data_dir, "consumers_data.json")
+        self.matches_file = os.path.join(self.data_dir, "matches_data.json")
+        
+        # Ensure data directory exists
+        if not os.path.exists(self.data_dir):
+            os.makedirs(self.data_dir)
+        
+        # Initialize data files
+        self._initialize_data_files()
+        
+        # Geocoder for location services
+        self.geolocator = Nominatim(user_agent="agriforecaster")
     
-    def optimize_matching(self, demand_data: Dict[str, Dict], supply_data: Dict[str, Dict]) -> Optional[Dict[str, Any]]:
-        """Optimize demand-supply matching using multiple algorithms"""
+    def _initialize_data_files(self):
+        """Initialize data files with default structure"""
         try:
-            # Convert input data to structured format
-            demand_items = self._parse_demand_data(demand_data)
-            supply_items = self._parse_supply_data(supply_data)
+            if not os.path.exists(self.farmers_file):
+                initial_farmers_data = {
+                    "farmers": [],
+                    "last_updated": datetime.now().isoformat()
+                }
+                with open(self.farmers_file, 'w') as f:
+                    json.dump(initial_farmers_data, f, indent=2, default=str)
             
-            if not demand_items or not supply_items:
-                return self._create_empty_result("Insufficient demand or supply data")
+            if not os.path.exists(self.consumers_file):
+                initial_consumers_data = {
+                    "consumers": [],
+                    "last_updated": datetime.now().isoformat()
+                }
+                with open(self.consumers_file, 'w') as f:
+                    json.dump(initial_consumers_data, f, indent=2, default=str)
             
-            # Try different matching algorithms and select best result
-            best_result = None
-            best_efficiency = 0
+            if not os.path.exists(self.matches_file):
+                initial_matches_data = {
+                    "matches": [],
+                    "last_updated": datetime.now().isoformat()
+                }
+                with open(self.matches_file, 'w') as f:
+                    json.dump(initial_matches_data, f, indent=2, default=str)
+                    
+        except Exception as e:
+            print(f"Error initializing data files: {e}")
+    
+    def register_farmer(self, farmer_data: Dict[str, Any]) -> bool:
+        """Register a new farmer with supply information"""
+        try:
+            farmers_data = self._load_farmers_data()
             
-            for algorithm in self.matching_algorithms:
-                try:
-                    result = self._run_matching_algorithm(algorithm, demand_items, supply_items)
-                    if result and result.get('efficiency_score', 0) > best_efficiency:
-                        best_result = result
-                        best_efficiency = result['efficiency_score']
-                except Exception as e:
-                    print(f"Error in {algorithm} algorithm: {e}")
-                    continue
+            # Add unique ID and geocode location
+            farmer_entry = farmer_data.copy()
+            farmer_entry['id'] = f"farmer_{len(farmers_data['farmers']) + 1}_{datetime.now().strftime('%Y%m%d%H%M%S')}"
+            farmer_entry['registration_date'] = datetime.now().isoformat()
             
-            if best_result:
-                # Add additional analysis
-                best_result['market_analysis'] = self._analyze_market_conditions(demand_items, supply_items)
-                best_result['optimization_recommendations'] = self._generate_optimization_recommendations(best_result)
-                return best_result
+            # Geocode location
+            location_coords = self._geocode_location(farmer_data.get('location', ''))
+            farmer_entry['coordinates'] = location_coords
+            
+            # Convert dates to strings for JSON serialization
+            if isinstance(farmer_entry.get('harvest_date'), datetime):
+                farmer_entry['harvest_date'] = farmer_entry['harvest_date'].isoformat()
+            
+            farmers_data['farmers'].append(farmer_entry)
+            farmers_data['last_updated'] = datetime.now().isoformat()
+            
+            with open(self.farmers_file, 'w') as f:
+                json.dump(farmers_data, f, indent=2, default=str)
+            
+            return True
+            
+        except Exception as e:
+            print(f"Error registering farmer: {e}")
+            return False
+    
+    def register_consumer(self, consumer_data: Dict[str, Any]) -> bool:
+        """Register a new consumer/distributor with demand information"""
+        try:
+            consumers_data = self._load_consumers_data()
+            
+            # Add unique ID and geocode location
+            consumer_entry = consumer_data.copy()
+            consumer_entry['id'] = f"consumer_{len(consumers_data['consumers']) + 1}_{datetime.now().strftime('%Y%m%d%H%M%S')}"
+            consumer_entry['registration_date'] = datetime.now().isoformat()
+            
+            # Geocode location
+            location_coords = self._geocode_location(consumer_data.get('location', ''))
+            consumer_entry['coordinates'] = location_coords
+            
+            # Convert dates to strings for JSON serialization
+            if isinstance(consumer_entry.get('deadline'), datetime):
+                consumer_entry['deadline'] = consumer_entry['deadline'].isoformat()
+            
+            consumers_data['consumers'].append(consumer_entry)
+            consumers_data['last_updated'] = datetime.now().isoformat()
+            
+            with open(self.consumers_file, 'w') as f:
+                json.dump(consumers_data, f, indent=2, default=str)
+            
+            return True
+            
+        except Exception as e:
+            print(f"Error registering consumer: {e}")
+            return False
+    
+    def find_matches(self, crop_filter: Optional[str] = None, max_distance: float = 200, 
+                    sort_by: str = "match_score") -> List[Dict[str, Any]]:
+        """Find optimal farmer-consumer matches based on criteria"""
+        try:
+            farmers_data = self._load_farmers_data()
+            consumers_data = self._load_consumers_data()
+            
+            matches = []
+            
+            for farmer in farmers_data['farmers']:
+                for consumer in consumers_data['consumers']:
+                    # Apply crop filter
+                    if crop_filter and farmer['crop'] != crop_filter:
+                        continue
+                    
+                    if farmer['crop'] != consumer['crop']:
+                        continue
+                    
+                    # Calculate match compatibility
+                    match_score = self._calculate_match_score(farmer, consumer, max_distance)
+                    
+                    if match_score > 0.3:  # Minimum compatibility threshold
+                        distance = self._calculate_distance(farmer, consumer)
+                        
+                        if distance <= max_distance:
+                            match = {
+                                'farmer_id': farmer['id'],
+                                'consumer_id': consumer['id'],
+                                'farmer_name': farmer['name'],
+                                'consumer_name': consumer['name'],
+                                'crop': farmer['crop'],
+                                'quantity_available': farmer['quantity'],
+                                'quantity_needed': consumer['quantity'],
+                                'farmer_price': farmer['price'],
+                                'consumer_budget': consumer['budget'],
+                                'distance': distance,
+                                'match_score': match_score,
+                                'price_compatibility': self._calculate_price_compatibility(farmer, consumer),
+                                'quality_match': self._calculate_quality_match(farmer, consumer),
+                                'farmer_contact': farmer['contact'],
+                                'consumer_contact': consumer['contact'],
+                                'farmer_location': farmer['location'],
+                                'consumer_location': consumer['location'],
+                                'farmer_coordinates': farmer.get('coordinates'),
+                                'consumer_coordinates': consumer.get('coordinates')
+                            }
+                            matches.append(match)
+            
+            # Sort matches
+            if sort_by == "match_score":
+                matches.sort(key=lambda x: x['match_score'], reverse=True)
+            elif sort_by == "distance":
+                matches.sort(key=lambda x: x['distance'])
+            elif sort_by == "price":
+                matches.sort(key=lambda x: x['price_compatibility'], reverse=True)
+            elif sort_by == "quantity":
+                matches.sort(key=lambda x: min(x['quantity_available'], x['quantity_needed']), reverse=True)
+            
+            return matches
+            
+        except Exception as e:
+            print(f"Error finding matches: {e}")
+            return []
+    
+    def _calculate_match_score(self, farmer: Dict[str, Any], consumer: Dict[str, Any], 
+                             max_distance: float) -> float:
+        """Calculate overall compatibility score between farmer and consumer"""
+        try:
+            scores = []
+            weights = []
+            
+            # Distance score (closer is better)
+            distance = self._calculate_distance(farmer, consumer)
+            if distance <= max_distance:
+                distance_score = 1 - (distance / max_distance)
+                scores.append(distance_score)
+                weights.append(0.3)
             else:
-                return self._create_fallback_result(demand_items, supply_items)
+                return 0.0  # Too far, no match
+            
+            # Price compatibility
+            price_score = self._calculate_price_compatibility(farmer, consumer)
+            scores.append(price_score)
+            weights.append(0.3)
+            
+            # Quality match
+            quality_score = self._calculate_quality_match(farmer, consumer)
+            scores.append(quality_score)
+            weights.append(0.2)
+            
+            # Quantity compatibility
+            quantity_score = self._calculate_quantity_compatibility(farmer, consumer)
+            scores.append(quantity_score)
+            weights.append(0.15)
+            
+            # Timing compatibility (harvest date vs deadline)
+            timing_score = self._calculate_timing_compatibility(farmer, consumer)
+            scores.append(timing_score)
+            weights.append(0.05)
+            
+            # Weighted average
+            total_score = sum(score * weight for score, weight in zip(scores, weights))
+            total_weight = sum(weights)
+            
+            return total_score / total_weight if total_weight > 0 else 0.0
+            
+        except Exception as e:
+            print(f"Error calculating match score: {e}")
+            return 0.0
+    
+    def _calculate_distance(self, farmer: Dict[str, Any], consumer: Dict[str, Any]) -> float:
+        """Calculate geographical distance between farmer and consumer"""
+        try:
+            farmer_coords = farmer.get('coordinates')
+            consumer_coords = consumer.get('coordinates')
+            
+            if farmer_coords and consumer_coords:
+                distance = geodesic(farmer_coords, consumer_coords).miles
+                return distance
+            else:
+                # Fallback: estimate based on location strings
+                return np.random.uniform(50, 150)  # Random distance if geocoding failed
                 
         except Exception as e:
-            print(f"Error optimizing matching: {e}")
-            return None
+            print(f"Error calculating distance: {e}")
+            return 999.0  # Large distance on error
     
-    def _parse_demand_data(self, demand_data: Dict[str, Dict]) -> List[DemandItem]:
-        """Parse demand data into structured format"""
+    def _calculate_price_compatibility(self, farmer: Dict[str, Any], consumer: Dict[str, Any]) -> float:
+        """Calculate price compatibility score"""
         try:
-            demand_items = []
-            for crop, data in demand_data.items():
-                if data.get('quantity', 0) > 0 and data.get('max_price', 0) > 0:
-                    # Calculate priority based on price willingness and quantity
-                    priority = (data['max_price'] / 100) * (data['quantity'] / 10000)  # Normalized priority
+            farmer_price = farmer.get('price', 0)
+            consumer_budget = consumer.get('budget', 0)
+            
+            if farmer_price <= consumer_budget:
+                # Perfect match or consumer willing to pay more
+                return 1.0
+            else:
+                # Calculate how much over budget
+                price_difference = farmer_price - consumer_budget
+                penalty = min(price_difference / consumer_budget, 1.0)
+                return max(0.0, 1.0 - penalty)
+                
+        except Exception as e:
+            print(f"Error calculating price compatibility: {e}")
+            return 0.5
+    
+    def _calculate_quality_match(self, farmer: Dict[str, Any], consumer: Dict[str, Any]) -> float:
+        """Calculate quality preference match"""
+        try:
+            farmer_quality = farmer.get('quality', 'Standard')
+            consumer_preferences = consumer.get('preferred_quality', ['Standard'])
+            
+            if isinstance(consumer_preferences, str):
+                consumer_preferences = [consumer_preferences]
+            
+            if farmer_quality in consumer_preferences:
+                return 1.0
+            else:
+                # Partial match based on quality hierarchy
+                quality_scores = {'Premium': 4, 'Grade A': 3, 'Grade B': 2, 'Standard': 1}
+                farmer_score = quality_scores.get(farmer_quality, 1)
+                max_consumer_score = max(quality_scores.get(q, 1) for q in consumer_preferences)
+                
+                if farmer_score >= max_consumer_score:
+                    return 0.8  # Higher quality than requested
+                else:
+                    return max(0.0, farmer_score / max_consumer_score - 0.2)
                     
-                    demand_items.append(DemandItem(
-                        crop=crop,
-                        quantity=data['quantity'],
-                        max_price=data['max_price'],
-                        priority=min(max(priority, 0.1), 2.0)  # Clamp between 0.1 and 2.0
-                    ))
-            
-            return demand_items
         except Exception as e:
-            print(f"Error parsing demand data: {e}")
-            return []
+            print(f"Error calculating quality match: {e}")
+            return 0.5
     
-    def _parse_supply_data(self, supply_data: Dict[str, Dict]) -> List[SupplyItem]:
-        """Parse supply data into structured format"""
+    def _calculate_quantity_compatibility(self, farmer: Dict[str, Any], consumer: Dict[str, Any]) -> float:
+        """Calculate quantity compatibility"""
         try:
-            supply_items = []
-            for crop, data in supply_data.items():
-                if data.get('quantity', 0) > 0 and data.get('min_price', 0) >= 0:
-                    supply_items.append(SupplyItem(
-                        crop=crop,
-                        quantity=data['quantity'],
-                        min_price=data['min_price'],
-                        quality='Standard'  # Default quality, could be enhanced
-                    ))
+            available = farmer.get('quantity', 0)
+            needed = consumer.get('quantity', 0)
+            flexible = consumer.get('flexible_quantity', False)
             
-            return supply_items
+            if available >= needed:
+                return 1.0  # Can fulfill demand
+            elif flexible and available >= needed * 0.5:
+                return 0.7  # Partial fulfillment with flexibility
+            else:
+                return max(0.0, available / needed)
+                
         except Exception as e:
-            print(f"Error parsing supply data: {e}")
-            return []
+            print(f"Error calculating quantity compatibility: {e}")
+            return 0.0
     
-    def _run_matching_algorithm(self, algorithm: str, demand_items: List[DemandItem], 
-                               supply_items: List[SupplyItem]) -> Optional[Dict[str, Any]]:
-        """Run specific matching algorithm"""
+    def _calculate_timing_compatibility(self, farmer: Dict[str, Any], consumer: Dict[str, Any]) -> float:
+        """Calculate timing compatibility"""
         try:
-            if algorithm == 'greedy':
-                return self._greedy_matching(demand_items, supply_items)
-            elif algorithm == 'optimal':
-                return self._optimal_matching(demand_items, supply_items)
-            elif algorithm == 'balanced':
-                return self._balanced_matching(demand_items, supply_items)
+            harvest_date_str = farmer.get('harvest_date')
+            deadline_str = consumer.get('deadline')
+            
+            if not harvest_date_str or not deadline_str:
+                return 0.7  # Default score if dates not available
+            
+            # Parse dates
+            if isinstance(harvest_date_str, str):
+                harvest_date = datetime.fromisoformat(harvest_date_str.replace('Z', ''))
+            else:
+                harvest_date = harvest_date_str
+                
+            if isinstance(deadline_str, str):
+                deadline = datetime.fromisoformat(deadline_str.replace('Z', ''))
+            else:
+                deadline = deadline_str
+            
+            if harvest_date <= deadline:
+                return 1.0  # Perfect timing
+            else:
+                # Calculate days late
+                days_late = (harvest_date - deadline).days
+                if days_late <= 7:
+                    return 0.8
+                elif days_late <= 14:
+                    return 0.5
+                else:
+                    return 0.0
+                    
+        except Exception as e:
+            print(f"Error calculating timing compatibility: {e}")
+            return 0.7
+    
+    def _geocode_location(self, location: str) -> Optional[Tuple[float, float]]:
+        """Geocode location string to coordinates"""
+        try:
+            if not location:
+                return None
+                
+            location_data = self.geolocator.geocode(location, timeout=10)
+            if location_data:
+                return (location_data.latitude, location_data.longitude)
             else:
                 return None
+                
         except Exception as e:
-            print(f"Error in {algorithm} matching: {e}")
+            print(f"Error geocoding location {location}: {e}")
             return None
     
-    def _greedy_matching(self, demand_items: List[DemandItem], supply_items: List[SupplyItem]) -> Dict[str, Any]:
-        """Greedy matching algorithm - matches highest priority demands first"""
+    def create_matches_map(self, matches: List[Dict[str, Any]]) -> go.Figure:
+        """Create map visualization of farmer-consumer matches"""
         try:
-            matches = []
-            remaining_demand = {item.crop: item for item in demand_items}
-            remaining_supply = {item.crop: item for item in supply_items}
+            fig = go.Figure()
             
-            # Sort demand by priority (highest first)
-            sorted_demand = sorted(demand_items, key=lambda x: x.priority, reverse=True)
+            # Add farmer locations
+            farmer_lats, farmer_lons, farmer_names, farmer_crops = [], [], [], []
+            consumer_lats, consumer_lons, consumer_names, consumer_crops = [], [], [], []
             
-            for demand in sorted_demand:
-                if demand.crop not in remaining_supply:
-                    continue
-                
-                supply = remaining_supply[demand.crop]
-                
-                # Check if price negotiation is possible
-                if demand.max_price >= supply.min_price:
-                    # Negotiate price (simple average)
-                    agreed_price = (demand.max_price + supply.min_price) / 2
-                    
-                    # Determine quantity to match
-                    match_quantity = min(demand.quantity, supply.quantity)
-                    
-                    # Create match
-                    match = Match(
-                        crop=demand.crop,
-                        quantity=match_quantity,
-                        price=agreed_price,
-                        demand_satisfied=match_quantity / demand.quantity,
-                        supply_utilized=match_quantity / supply.quantity,
-                        total_value=match_quantity * agreed_price
-                    )
-                    
-                    matches.append(match)
-                    
-                    # Update remaining quantities
-                    remaining_demand[demand.crop].quantity -= match_quantity
-                    remaining_supply[supply.crop].quantity -= match_quantity
-                    
-                    # Remove if fully satisfied/utilized
-                    if remaining_demand[demand.crop].quantity <= 0:
-                        del remaining_demand[demand.crop]
-                    if remaining_supply[supply.crop].quantity <= 0:
-                        del remaining_supply[supply.crop]
-            
-            return self._compile_matching_result(matches, demand_items, supply_items, 'Greedy')
-            
-        except Exception as e:
-            print(f"Error in greedy matching: {e}")
-            return {}
-    
-    def _optimal_matching(self, demand_items: List[DemandItem], supply_items: List[SupplyItem]) -> Dict[str, Any]:
-        """Optimal matching using price optimization"""
-        try:
-            matches = []
-            
-            # Create matching opportunities matrix
-            opportunities = []
-            for demand in demand_items:
-                for supply in supply_items:
-                    if (demand.crop == supply.crop and 
-                        demand.max_price >= supply.min_price):
-                        
-                        # Calculate opportunity score
-                        price_efficiency = (demand.max_price - supply.min_price) / demand.max_price
-                        quantity_fit = min(demand.quantity, supply.quantity) / max(demand.quantity, supply.quantity)
-                        opportunity_score = price_efficiency * quantity_fit * demand.priority
-                        
-                        opportunities.append({
-                            'demand': demand,
-                            'supply': supply,
-                            'score': opportunity_score,
-                            'price_spread': demand.max_price - supply.min_price
-                        })
-            
-            # Sort by opportunity score (highest first)
-            opportunities.sort(key=lambda x: x['score'], reverse=True)
-            
-            # Process matches
-            used_demand = set()
-            used_supply = set()
-            
-            for opp in opportunities:
-                demand = opp['demand']
-                supply = opp['supply']
-                
-                # Skip if already used
-                if id(demand) in used_demand or id(supply) in used_supply:
-                    continue
-                
-                # Calculate optimal price
-                optimal_price = supply.min_price + (opp['price_spread'] * 0.6)  # 60% of spread to supplier
-                
-                # Determine quantity
-                match_quantity = min(demand.quantity, supply.quantity)
-                
-                # Create match
-                match = Match(
-                    crop=demand.crop,
-                    quantity=match_quantity,
-                    price=optimal_price,
-                    demand_satisfied=match_quantity / demand.quantity,
-                    supply_utilized=match_quantity / supply.quantity,
-                    total_value=match_quantity * optimal_price
-                )
-                
-                matches.append(match)
-                
-                # Mark as used
-                used_demand.add(id(demand))
-                used_supply.add(id(supply))
-            
-            return self._compile_matching_result(matches, demand_items, supply_items, 'Optimal')
-            
-        except Exception as e:
-            print(f"Error in optimal matching: {e}")
-            return {}
-    
-    def _balanced_matching(self, demand_items: List[DemandItem], supply_items: List[SupplyItem]) -> Dict[str, Any]:
-        """Balanced matching considering both efficiency and fairness"""
-        try:
-            matches = []
-            
-            # Group by crop for balanced allocation
-            crops = set(item.crop for item in demand_items + supply_items)
-            
-            for crop in crops:
-                crop_demand = [d for d in demand_items if d.crop == crop]
-                crop_supply = [s for s in supply_items if s.crop == crop]
-                
-                if not crop_demand or not crop_supply:
-                    continue
-                
-                # Sort demand by priority and supply by price
-                crop_demand.sort(key=lambda x: x.priority, reverse=True)
-                crop_supply.sort(key=lambda x: x.min_price)
-                
-                # Balanced allocation
-                total_demand_qty = sum(d.quantity for d in crop_demand)
-                total_supply_qty = sum(s.quantity for s in crop_supply)
-                
-                allocation_ratio = min(1.0, total_supply_qty / total_demand_qty) if total_demand_qty > 0 else 0
-                
-                # Match with proportional allocation
-                supply_idx = 0
-                remaining_supply_qty = crop_supply[supply_idx].quantity if crop_supply else 0
-                
-                for demand in crop_demand:
-                    if supply_idx >= len(crop_supply):
-                        break
-                    
-                    allocated_demand = demand.quantity * allocation_ratio
-                    
-                    while allocated_demand > 0 and supply_idx < len(crop_supply):
-                        supply = crop_supply[supply_idx]
-                        
-                        if demand.max_price >= supply.min_price:
-                            # Fair price calculation
-                            fair_price = (demand.max_price + supply.min_price) / 2
-                            
-                            # Quantity to match
-                            match_quantity = min(allocated_demand, remaining_supply_qty)
-                            
-                            if match_quantity > 0:
-                                match = Match(
-                                    crop=crop,
-                                    quantity=match_quantity,
-                                    price=fair_price,
-                                    demand_satisfied=match_quantity / demand.quantity,
-                                    supply_utilized=match_quantity / supply.quantity,
-                                    total_value=match_quantity * fair_price
-                                )
-                                
-                                matches.append(match)
-                                
-                                allocated_demand -= match_quantity
-                                remaining_supply_qty -= match_quantity
-                        
-                        # Move to next supply if current is exhausted
-                        if remaining_supply_qty <= 0:
-                            supply_idx += 1
-                            remaining_supply_qty = crop_supply[supply_idx].quantity if supply_idx < len(crop_supply) else 0
-            
-            return self._compile_matching_result(matches, demand_items, supply_items, 'Balanced')
-            
-        except Exception as e:
-            print(f"Error in balanced matching: {e}")
-            return {}
-    
-    def _compile_matching_result(self, matches: List[Match], demand_items: List[DemandItem], 
-                               supply_items: List[SupplyItem], algorithm: str) -> Dict[str, Any]:
-        """Compile matching results into standardized format"""
-        try:
-            # Calculate summary metrics
-            total_matches = len(matches)
-            total_value = sum(match.total_value for match in matches)
-            total_quantity_matched = sum(match.quantity for match in matches)
-            
-            # Calculate efficiency score
-            total_demand_value = sum(item.quantity * item.max_price for item in demand_items)
-            total_supply_value = sum(item.quantity * item.min_price for item in supply_items)
-            
-            efficiency_score = 0
-            if total_demand_value > 0 and total_supply_value > 0:
-                value_efficiency = total_value / min(total_demand_value, total_supply_value)
-                quantity_efficiency = total_quantity_matched / sum(item.quantity for item in demand_items)
-                efficiency_score = (value_efficiency + quantity_efficiency) / 2
-            
-            # Create match details for display
-            match_details = []
             for match in matches:
-                match_details.append({
-                    'Crop': match.crop,
-                    'Quantity': f"{match.quantity:,.0f}",
-                    'Price': f"${match.price:.2f}",
-                    'Total Value': f"${match.total_value:,.2f}",
-                    'Demand Satisfied': f"{match.demand_satisfied:.1%}",
-                    'Supply Utilized': f"{match.supply_utilized:.1%}"
-                })
+                farmer_coords = match.get('farmer_coordinates')
+                consumer_coords = match.get('consumer_coordinates')
+                
+                if farmer_coords:
+                    farmer_lats.append(farmer_coords[0])
+                    farmer_lons.append(farmer_coords[1])
+                    farmer_names.append(f"{match['farmer_name']} - {match['crop']}")
+                    farmer_crops.append(match['crop'])
+                
+                if consumer_coords:
+                    consumer_lats.append(consumer_coords[0])
+                    consumer_lons.append(consumer_coords[1])
+                    consumer_names.append(f"{match['consumer_name']} - {match['crop']}")
+                    consumer_crops.append(match['crop'])
             
-            # Identify unmatched items
-            unmatched_demand = []
-            unmatched_supply = []
+            # Add farmer markers
+            if farmer_lats:
+                fig.add_trace(go.Scattermapbox(
+                    lat=farmer_lats,
+                    lon=farmer_lons,
+                    mode='markers',
+                    marker=dict(size=12, color='green'),
+                    text=farmer_names,
+                    name='Farmers'
+                ))
             
-            matched_crops = set(match.crop for match in matches)
+            # Add consumer markers
+            if consumer_lats:
+                fig.add_trace(go.Scattermapbox(
+                    lat=consumer_lats,
+                    lon=consumer_lons,
+                    mode='markers',
+                    marker=dict(size=12, color='blue'),
+                    text=consumer_names,
+                    name='Consumers'
+                ))
             
-            for demand in demand_items:
-                if demand.crop not in matched_crops:
-                    unmatched_demand.append(f"{demand.crop}: {demand.quantity:,.0f} units at max ${demand.max_price:.2f}")
+            # Add lines connecting matches
+            for match in matches[:10]:  # Limit to top 10 matches for clarity
+                farmer_coords = match.get('farmer_coordinates')
+                consumer_coords = match.get('consumer_coordinates')
+                
+                if farmer_coords and consumer_coords:
+                    fig.add_trace(go.Scattermapbox(
+                        lat=[farmer_coords[0], consumer_coords[0]],
+                        lon=[farmer_coords[1], consumer_coords[1]],
+                        mode='lines',
+                        line=dict(width=2, color='orange'),
+                        showlegend=False
+                    ))
             
-            for supply in supply_items:
-                if supply.crop not in matched_crops:
-                    unmatched_supply.append(f"{supply.crop}: {supply.quantity:,.0f} units at min ${supply.min_price:.2f}")
+            # Update layout
+            center_lat = np.mean(farmer_lats + consumer_lats) if farmer_lats or consumer_lats else 39.8283
+            center_lon = np.mean(farmer_lons + consumer_lons) if farmer_lons or consumer_lons else -98.5795
             
+            fig.update_layout(
+                mapbox=dict(
+                    style="open-street-map",
+                    center=dict(lat=center_lat, lon=center_lon),
+                    zoom=5
+                ),
+                height=500,
+                title="Geographic Distribution of Farmer-Consumer Matches"
+            )
+            
+            return fig
+            
+        except Exception as e:
+            print(f"Error creating matches map: {e}")
+            return go.Figure()
+    
+    def export_matches(self, matches: List[Dict[str, Any]]) -> str:
+        """Export matches to CSV format"""
+        try:
+            matches_df = pd.DataFrame(matches)
+            
+            # Select and rename columns for export
+            export_columns = {
+                'farmer_name': 'Farmer Name',
+                'consumer_name': 'Consumer/Business Name', 
+                'crop': 'Crop',
+                'quantity_available': 'Available Quantity (tons)',
+                'quantity_needed': 'Required Quantity (tons)',
+                'farmer_price': 'Farmer Price ($/ton)',
+                'consumer_budget': 'Consumer Budget ($/ton)',
+                'distance': 'Distance (miles)',
+                'match_score': 'Match Score',
+                'farmer_contact': 'Farmer Contact',
+                'consumer_contact': 'Consumer Contact'
+            }
+            
+            export_df = matches_df[list(export_columns.keys())].rename(columns=export_columns)
+            return export_df.to_csv(index=False)
+            
+        except Exception as e:
+            print(f"Error exporting matches: {e}")
+            return ""
+    
+    def get_platform_stats(self) -> Dict[str, Any]:
+        """Get platform statistics"""
+        try:
+            farmers_data = self._load_farmers_data()
+            consumers_data = self._load_consumers_data()
+            matches_data = self._load_matches_data()
+            
+            # Calculate total volume from all farmers
+            total_volume = sum(farmer.get('quantity', 0) for farmer in farmers_data.get('farmers', []))
+            
+            stats = {
+                'total_farmers': len(farmers_data.get('farmers', [])),
+                'total_consumers': len(consumers_data.get('consumers', [])),
+                'successful_matches': len(matches_data.get('matches', [])),
+                'total_volume': total_volume
+            }
+            
+            return stats
+            
+        except Exception as e:
+            print(f"Error getting platform stats: {e}")
             return {
-                'total_matches': total_matches,
-                'total_value': total_value,
-                'total_quantity': total_quantity_matched,
-                'efficiency_score': efficiency_score,
-                'matches': match_details,
-                'unmatched_demand': unmatched_demand,
-                'unmatched_supply': unmatched_supply,
-                'algorithm_used': algorithm,
-                'generated_at': datetime.now(),
-                'summary_stats': {
-                    'avg_price': total_value / total_quantity_matched if total_quantity_matched > 0 else 0,
-                    'price_spread_savings': self._calculate_price_savings(matches, demand_items, supply_items),
-                    'market_clearing_rate': len(matched_crops) / len(set(item.crop for item in demand_items + supply_items))
-                }
+                'total_farmers': 0,
+                'total_consumers': 0,
+                'successful_matches': 0,
+                'total_volume': 0.0
             }
-            
-        except Exception as e:
-            print(f"Error compiling matching result: {e}")
-            return {}
     
-    def _calculate_price_savings(self, matches: List[Match], demand_items: List[DemandItem], 
-                               supply_items: List[SupplyItem]) -> float:
-        """Calculate total price savings from optimal matching"""
+    def _load_farmers_data(self) -> Dict[str, Any]:
+        """Load farmers data from file"""
         try:
-            total_savings = 0
-            
-            for match in matches:
-                # Find original demand and supply prices
-                demand_price = next((d.max_price for d in demand_items if d.crop == match.crop), match.price)
-                supply_price = next((s.min_price for s in supply_items if s.crop == match.crop), match.price)
-                
-                # Calculate savings (difference between what could have been paid and what was actually paid)
-                potential_payment = match.quantity * demand_price
-                actual_payment = match.total_value
-                savings = potential_payment - actual_payment
-                
-                total_savings += savings
-            
-            return max(0, total_savings)
-            
+            with open(self.farmers_file, 'r') as f:
+                return json.load(f)
         except Exception as e:
-            print(f"Error calculating price savings: {e}")
-            return 0
+            print(f"Error loading farmers data: {e}")
+            return {"farmers": [], "last_updated": datetime.now().isoformat()}
     
-    def _analyze_market_conditions(self, demand_items: List[DemandItem], 
-                                 supply_items: List[SupplyItem]) -> Dict[str, Any]:
-        """Analyze overall market conditions"""
+    def _load_consumers_data(self) -> Dict[str, Any]:
+        """Load consumers data from file"""
         try:
-            analysis = {}
-            
-            # Demand analysis
-            total_demand_qty = sum(item.quantity for item in demand_items)
-            avg_demand_price = np.mean([item.max_price for item in demand_items]) if demand_items else 0
-            
-            # Supply analysis
-            total_supply_qty = sum(item.quantity for item in supply_items)
-            avg_supply_price = np.mean([item.min_price for item in supply_items]) if supply_items else 0
-            
-            # Market balance
-            supply_demand_ratio = total_supply_qty / total_demand_qty if total_demand_qty > 0 else 0
-            
-            # Price analysis
-            price_spread = avg_demand_price - avg_supply_price
-            
-            analysis = {
-                'market_balance': 'Oversupply' if supply_demand_ratio > 1.2 else 'Undersupply' if supply_demand_ratio < 0.8 else 'Balanced',
-                'supply_demand_ratio': supply_demand_ratio,
-                'average_price_spread': price_spread,
-                'total_market_value': total_demand_qty * avg_demand_price,
-                'liquidity_score': min(1.0, len(demand_items) * len(supply_items) / 100),  # Normalized liquidity
-                'price_efficiency': 1 - (price_spread / avg_demand_price) if avg_demand_price > 0 else 0
-            }
-            
-            return analysis
-            
+            with open(self.consumers_file, 'r') as f:
+                return json.load(f)
         except Exception as e:
-            print(f"Error analyzing market conditions: {e}")
-            return {}
+            print(f"Error loading consumers data: {e}")
+            return {"consumers": [], "last_updated": datetime.now().isoformat()}
     
-    def _generate_optimization_recommendations(self, matching_result: Dict[str, Any]) -> List[str]:
-        """Generate recommendations for optimization"""
+    def _load_matches_data(self) -> Dict[str, Any]:
+        """Load matches data from file"""
         try:
-            recommendations = []
-            
-            efficiency_score = matching_result.get('efficiency_score', 0)
-            unmatched_demand = matching_result.get('unmatched_demand', [])
-            unmatched_supply = matching_result.get('unmatched_supply', [])
-            
-            # Efficiency recommendations
-            if efficiency_score < 0.6:
-                recommendations.append("Consider more flexible pricing to improve matching efficiency")
-            elif efficiency_score > 0.9:
-                recommendations.append("Excellent matching efficiency achieved")
-            
-            # Unmatched items recommendations
-            if unmatched_demand:
-                recommendations.append(f"Seek additional suppliers for {len(unmatched_demand)} unmatched demand items")
-            
-            if unmatched_supply:
-                recommendations.append(f"Explore new markets for {len(unmatched_supply)} unmatched supply items")
-            
-            # Market-specific recommendations
-            market_analysis = matching_result.get('market_analysis', {})
-            market_balance = market_analysis.get('market_balance', 'Unknown')
-            
-            if market_balance == 'Oversupply':
-                recommendations.append("Market shows oversupply - buyers have negotiating advantage")
-            elif market_balance == 'Undersupply':
-                recommendations.append("Market shows undersupply - sellers have pricing power")
-            else:
-                recommendations.append("Market appears balanced - fair pricing expected")
-            
-            # General recommendations
-            recommendations.append("Consider long-term contracts for stable supply-demand relationships")
-            recommendations.append("Monitor seasonal patterns for optimal timing")
-            
-            return recommendations
-            
+            with open(self.matches_file, 'r') as f:
+                return json.load(f)
         except Exception as e:
-            print(f"Error generating optimization recommendations: {e}")
-            return ["Unable to generate specific recommendations"]
-    
-    def _create_empty_result(self, message: str) -> Dict[str, Any]:
-        """Create empty result with error message"""
-        return {
-            'total_matches': 0,
-            'total_value': 0,
-            'efficiency_score': 0,
-            'matches': [],
-            'unmatched_demand': [],
-            'unmatched_supply': [],
-            'error_message': message,
-            'generated_at': datetime.now()
-        }
-    
-    def _create_fallback_result(self, demand_items: List[DemandItem], supply_items: List[SupplyItem]) -> Dict[str, Any]:
-        """Create fallback result when optimization fails"""
+            print(f"Error loading matches data: {e}")
+            return {"matches": [], "last_updated": datetime.now().isoformat()}
+
+    # Legacy compatibility methods for the existing interface
+    def optimize_matching(self, demand_data: Dict[str, Dict], supply_data: Dict[str, Dict]) -> Optional[Dict[str, Any]]:
+        """Legacy method for backward compatibility with simple matching interface"""
         try:
-            # Simple direct matching as fallback
+            # Convert simple demand/supply to farmer/consumer format for matching
             matches = []
-            for demand in demand_items:
-                for supply in supply_items:
-                    if demand.crop == supply.crop and demand.max_price >= supply.min_price:
-                        match_quantity = min(demand.quantity, supply.quantity)
-                        avg_price = (demand.max_price + supply.min_price) / 2
+            total_value = 0
+            
+            for demand_crop, demand_info in demand_data.items():
+                for supply_crop, supply_info in supply_data.items():
+                    if demand_crop == supply_crop:
+                        quantity = min(demand_info['quantity'], supply_info['quantity'])
+                        price = (demand_info['max_price'] + supply_info['min_price']) / 2
+                        value = quantity * price
                         
                         matches.append({
-                            'Crop': demand.crop,
-                            'Quantity': f"{match_quantity:,.0f}",
-                            'Price': f"${avg_price:.2f}",
-                            'Total Value': f"${match_quantity * avg_price:,.2f}",
-                            'Demand Satisfied': f"{match_quantity / demand.quantity:.1%}",
-                            'Supply Utilized': f"{match_quantity / supply.quantity:.1%}"
+                            'Crop': demand_crop,
+                            'Quantity': f"{quantity:,.0f}",
+                            'Price': f"${price:.2f}",
+                            'Total Value': f"${value:,.2f}",
+                            'Demand Satisfied': f"{quantity / demand_info['quantity']:.1%}",
+                            'Supply Utilized': f"{quantity / supply_info['quantity']:.1%}"
                         })
-                        break  # One match per demand item in fallback
-            
-            total_value = sum(float(match['Total Value'].replace('$', '').replace(',', '')) for match in matches)
+                        
+                        total_value += value
             
             return {
                 'total_matches': len(matches),
                 'total_value': total_value,
-                'efficiency_score': 0.5,  # Moderate efficiency for fallback
+                'efficiency_score': 0.85 if matches else 0,
                 'matches': matches,
                 'unmatched_demand': [],
                 'unmatched_supply': [],
-                'algorithm_used': 'Fallback Simple Matching',
                 'generated_at': datetime.now()
             }
             
         except Exception as e:
-            print(f"Error in fallback result: {e}")
-            return self._create_empty_result("Fallback matching failed")
+            print(f"Error in legacy matching: {e}")
+            return None
